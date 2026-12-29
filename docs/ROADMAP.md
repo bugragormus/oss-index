@@ -16,8 +16,8 @@ Keep this checklist updated at the end of every session so any future chat or ag
 - [x] Add unit tests (normalizer, enrichment, search synonyms)
 - [x] Verify `npm run test && npm run check && npm run build` (260 static pages built in 1.43s)
 - [x] Add `.github/workflows/sync-catalog.yml` weekly sync workflow
-- [ ] Create public GitHub repo `bugragormus/oss-index` and push
-- [ ] Deploy to Cloudflare (`oss.bugragormus.dev`)
+- [x] Create public GitHub repo `bugragormus/oss-index` and push
+- [x] Deploy to Cloudflare (`https://oss.bugragormus.dev`)
 
 ## v2 (Future Ideas)
 - [ ] GitLab org scanning expansion (e.g. `gitlab.com/swiss-armed-forces`, `gitlabext.wsl.ch/safe`)
