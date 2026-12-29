@@ -1,0 +1,59 @@
+---
+import { getDictionary } from '@/i18n';
+import type { Locale } from '@/lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+
+const refs = [
+  { label: 'swiss/index', url: 'https://github.com/swiss/index' },
+  { label: 'swiss/oss-catalog', url: 'https://github.com/swiss/oss-catalog' },
+  { label: 'publiccode.yml standard', url: 'https://yml.publiccode.tools/' },
+  { label: 'opensource.admin.ch', url: 'https://www.opensource.admin.ch/' },
+  { label: 'bugragormus.dev', url: 'https://bugragormus.dev/' },
+];
+---
+
+<div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16">
+  <header class="border-b border-[var(--border-hairline)] pb-8">
+    <div class="eyebrow mb-3 flex items-center gap-2">
+      <span class="inline-block h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
+      <span>{t.about.eyebrow}</span>
+    </div>
+    <h1 class="text-3xl font-semibold tracking-[-0.03em] text-[var(--text-primary)] sm:text-4xl">
+      {t.about.title}
+    </h1>
+    <p class="mt-4 text-[15.5px] leading-relaxed text-[var(--text-secondary)]">{t.about.subtitle}</p>
+  </header>
+
+  <section class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
+    {t.about.sections.map((section) => (
+      <div class="card-flat p-6">
+        <h2 class="text-[16px] font-semibold tracking-[-0.01em] text-[var(--text-primary)]">
+          {section.heading}
+        </h2>
+        <p class="mt-2 text-[14px] leading-relaxed text-[var(--text-secondary)]">{section.body}</p>
+      </div>
+    ))}
+  </section>
+
+  <section class="mt-12 border-t border-[var(--border-hairline)] pt-8">
+    <h2 class="eyebrow mb-4">{t.about.linksTitle}</h2>
+    <div class="flex flex-wrap gap-2.5">
+      {refs.map((ref) => (
+        <a
+          href={ref.url}
+          target="_blank"
+          rel="noreferrer"
+          class="font-mono-tech rounded-md border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3 py-1.5 text-[12px] text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
+        >
+          {ref.label} ↗
+        </a>
+      ))}
+    </div>
+  </section>
+</div>

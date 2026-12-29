@@ -1,0 +1,31 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ToolDetailContent from '@/components/ToolDetailContent.astro';
+import { loadCatalogData } from '@/lib/data';
+import type { CatalogTool } from '@/lib/types';
+
+export async function getStaticPaths() {
+  const { tools } = await loadCatalogData();
+  return tools.map((tool) => ({
+    params: { slug: tool.slug },
+    props: { tool },
+  }));
+}
+
+interface Props {
+  tool: CatalogTool;
+}
+
+const { tool } = Astro.props;
+const locale = 'tr' as const;
+---
+
+<BaseLayout
+  title={`${tool.name} — OSS Index`}
+  description={tool.ai.summary.tr || tool.shortDescription}
+  locale={locale}
+  activeNav="catalog"
+  alternatePath={`/tools/${tool.slug}/`}
+>
+  <ToolDetailContent tool={tool} locale={locale} />
+</BaseLayout>

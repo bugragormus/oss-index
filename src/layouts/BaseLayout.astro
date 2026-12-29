@@ -1,0 +1,136 @@
+---
+import '@/styles/global.css';
+import { getDictionary, localePath } from '@/i18n';
+import type { Locale } from '@/lib/types';
+
+interface Props {
+  title: string;
+  description?: string;
+  locale: Locale;
+  activeNav?: 'catalog' | 'sources' | 'about';
+  alternatePath?: string;
+}
+
+const { title, description, locale, activeNav = 'catalog', alternatePath } = Astro.props;
+const t = getDictionary(locale);
+const otherLocale: Locale = locale === 'en' ? 'tr' : 'en';
+const switchHref = alternatePath ?? localePath(otherLocale, Astro.url.pathname.replace(/^\/tr(?=\/|$)/, '') || '/');
+const metaDesc = description ?? t.hero.subtitle;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={metaDesc} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="flex min-h-screen flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+    <header class="sticky top-0 z-40 border-b border-[var(--border-hairline)] bg-[var(--bg-canvas)]/92 backdrop-blur-sm">
+      <div class="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:px-6">
+        <a
+          href={localePath(locale, '/')}
+          class="flex items-center gap-0.5 text-[15px] font-semibold tracking-tight text-[var(--text-primary)]"
+        >
+          <span>{t.brand}</span>
+          <span class="text-[var(--accent)]">.</span>
+        </a>
+
+        <nav class="hidden items-center gap-6 sm:flex" aria-label="Main navigation">
+          <a
+            href={localePath(locale, '/')}
+            class={`text-[13.5px] transition-colors ${
+              activeNav === 'catalog'
+                ? 'font-medium text-[var(--text-primary)]'
+                : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+            }`}
+          >
+            {t.nav.catalog}
+          </a>
+          <a
+            href={localePath(locale, '/sources/')}
+            class={`text-[13.5px] transition-colors ${
+              activeNav === 'sources'
+                ? 'font-medium text-[var(--text-primary)]'
+                : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+            }`}
+          >
+            {t.nav.sources}
+          </a>
+          <a
+            href={localePath(locale, '/about/')}
+            class={`text-[13.5px] transition-colors ${
+              activeNav === 'about'
+                ? 'font-medium text-[var(--text-primary)]'
+                : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+            }`}
+          >
+            {t.nav.about}
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href={switchHref}
+            class="font-mono-tech inline-flex items-center rounded-md border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-2.5 py-1 text-[11px] font-medium tracking-wider text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
+            aria-label={locale === 'en' ? 'Switch to Turkish' : 'İngilizceye geç'}
+          >
+            <span class={locale === 'en' ? 'text-[var(--text-primary)]' : 'text-[var(--text-muted)]'}>EN</span>
+            <span class="mx-1.5 text-[var(--border-strong)]">/</span>
+            <span class={locale === 'tr' ? 'text-[var(--text-primary)]' : 'text-[var(--text-muted)]'}>TR</span>
+          </a>
+        </div>
+      </div>
+
+      <nav class="flex items-center gap-5 border-t border-[var(--border-hairline)] px-4 py-2 sm:hidden" aria-label="Mobile navigation">
+        <a
+          href={localePath(locale, '/')}
+          class={`text-[13px] ${activeNav === 'catalog' ? 'font-medium text-[var(--text-primary)]' : 'text-[var(--text-secondary)]'}`}
+        >
+          {t.nav.catalog}
+        </a>
+        <a
+          href={localePath(locale, '/sources/')}
+          class={`text-[13px] ${activeNav === 'sources' ? 'font-medium text-[var(--text-primary)]' : 'text-[var(--text-secondary)]'}`}
+        >
+          {t.nav.sources}
+        </a>
+        <a
+          href={localePath(locale, '/about/')}
+          class={`text-[13px] ${activeNav === 'about' ? 'font-medium text-[var(--text-primary)]' : 'text-[var(--text-secondary)]'}`}
+        >
+          {t.nav.about}
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="mt-20 border-t border-[var(--border-hairline)] bg-[var(--bg-canvas)]">
+      <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-[12.5px] text-[var(--text-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <span class="font-medium text-[var(--text-secondary)]">{t.brand}<span class="text-[var(--accent)]">.</span></span>
+          <span>{t.footer.builtBy}</span>
+        </div>
+        <div class="font-mono-tech flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px]">
+          <a href="https://github.com/swiss/index" target="_blank" rel="noreferrer" class="hover:text-[var(--text-primary)]">
+            {t.footer.dataSource}
+          </a>
+          <a href="https://github.com/bugragormus/oss-index" target="_blank" rel="noreferrer" class="hover:text-[var(--text-primary)]">
+            GitHub
+          </a>
+          <span>{t.footer.license}</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

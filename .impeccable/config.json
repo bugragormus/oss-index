@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-29T15:06:43.687Z",
+        "reason": "Matches the owner portfolio typography standard on bugragormus.dev"
+      }
+    ]
+  }
+}

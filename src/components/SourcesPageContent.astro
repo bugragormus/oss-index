@@ -1,0 +1,90 @@
+---
+import { getDictionary } from '@/i18n';
+import type { CatalogMeta, Locale, ValidationIssue } from '@/lib/types';
+
+interface Props {
+  locale: Locale;
+  meta: CatalogMeta;
+  issues: ValidationIssue[];
+}
+
+const { locale, meta, issues } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+  <header class="max-w-3xl border-b border-[var(--border-hairline)] pb-8">
+    <div class="eyebrow mb-3 flex items-center gap-2">
+      <span class="inline-block h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
+      <span>{t.sources.eyebrow}</span>
+    </div>
+    <h1 class="text-3xl font-semibold tracking-[-0.03em] text-[var(--text-primary)] sm:text-4xl">
+      {t.sources.title}
+    </h1>
+    <p class="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{t.sources.subtitle}</p>
+  </header>
+
+  <section class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
+    <div class="card-flat p-5">
+      <div class="font-mono-tech text-2xl font-medium text-[var(--text-primary)]">{meta.totalOrgsScanned}</div>
+      <div class="mt-1 text-[12.5px] text-[var(--text-muted)]">{t.sources.orgsScanned}</div>
+    </div>
+    <div class="card-flat p-5">
+      <div class="font-mono-tech text-2xl font-medium text-[var(--text-primary)]">{meta.totalOrgsWithPubliccode}</div>
+      <div class="mt-1 text-[12.5px] text-[var(--text-muted)]">{t.sources.orgsMatched}</div>
+    </div>
+    <div class="card-flat p-5">
+      <div class="font-mono-tech text-2xl font-medium text-[var(--accent)]">{issues.length}</div>
+      <div class="mt-1 text-[12.5px] text-[var(--text-muted)]">{t.sources.totalIssues}</div>
+    </div>
+    <div class="card-flat p-5">
+      <div class="font-mono-tech text-xl font-medium uppercase text-[var(--text-primary)]">{meta.enrichmentMode}</div>
+      <div class="mt-1 text-[12.5px] text-[var(--text-muted)]">{t.sources.enrichMode}</div>
+    </div>
+  </section>
+
+  <section class="mt-12">
+    <h2 class="text-xl font-semibold tracking-[-0.02em] text-[var(--text-primary)]">
+      {t.sources.issuesHeading}
+    </h2>
+    {issues.length === 0 ? (
+      <p class="mt-4 text-[14px] text-[var(--text-secondary)]">{t.sources.noIssues}</p>
+    ) : (
+      <div class="mt-4 overflow-x-auto rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
+        <table class="w-full border-collapse text-left text-[13px]">
+          <thead>
+            <tr class="border-b border-[var(--border-hairline)] bg-[var(--bg-subtle)] font-mono-tech text-[11px] uppercase tracking-wider text-[var(--text-muted)]">
+              <th class="px-4 py-3 font-medium">{t.sources.tableRepo}</th>
+              <th class="px-4 py-3 font-medium">{t.sources.tableOrg}</th>
+              <th class="px-4 py-3 font-medium">{t.sources.tableIssue}</th>
+              <th class="px-4 py-3 font-medium">{t.sources.tableAction}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border-hairline)]">
+            {issues.map((issue) => (
+              <tr class="hover:bg-[var(--bg-canvas)]">
+                <td class="px-4 py-3 font-mono-tech text-[12px] text-[var(--text-primary)]">{issue.repo}</td>
+                <td class="px-4 py-3 text-[var(--text-secondary)]">{issue.org}</td>
+                <td class="px-4 py-3">
+                  <span class="font-mono-tech rounded-md bg-[var(--accent-soft)] px-2 py-0.5 text-[11px] text-[var(--accent)]">
+                    {t.sources.issueCodes[issue.code] ?? issue.code}
+                  </span>
+                </td>
+                <td class="px-4 py-3">
+                  <a
+                    href={issue.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    class="font-mono-tech text-[11.5px] text-[var(--text-secondary)] underline decoration-[var(--border-strong)] underline-offset-2 hover:text-[var(--text-primary)]"
+                  >
+                    publiccode.yml
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+</div>

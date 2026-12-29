@@ -1,0 +1,14 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CatalogExplorer from '@/components/CatalogExplorer';
+import { getDictionary } from '@/i18n';
+import { loadCatalogData } from '@/lib/data';
+
+const locale = 'tr' as const;
+const t = getDictionary(locale);
+const { tools, meta } = await loadCatalogData();
+---
+
+<BaseLayout title={`${t.brand} — ${t.tagline}`} locale={locale} activeNav="catalog" alternatePath="/">
+  <CatalogExplorer client:load tools={tools} meta={meta} locale={locale} />
+</BaseLayout>

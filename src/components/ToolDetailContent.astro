@@ -1,0 +1,160 @@
+---
+import { ArrowLeft, ExternalLink, FileCode2, Globe } from 'lucide-react';
+import ToolDetailTabs from '@/components/ToolDetailTabs';
+import { formatCategory, formatDate, getDictionary, localePath } from '@/i18n';
+import type { CatalogTool, Locale } from '@/lib/types';
+
+interface Props {
+  tool: CatalogTool;
+  locale: Locale;
+}
+
+const { tool, locale } = Astro.props;
+const t = getDictionary(locale);
+
+const metaRows = [
+  { label: t.detail.metadata.organisation, value: tool.org.name },
+  { label: t.detail.metadata.tier, value: t.tiers[tool.org.tier] },
+  { label: t.detail.metadata.license, value: tool.license, mono: true },
+  { label: t.detail.metadata.type, value: tool.softwareType ?? '—', mono: true },
+  { label: t.detail.metadata.status, value: tool.developmentStatus ?? '—', mono: true },
+  { label: t.detail.metadata.maintenance, value: tool.maintenanceType ?? '—', mono: true },
+  { label: t.detail.metadata.language, value: tool.repo.language ?? '—', mono: true },
+  { label: t.detail.metadata.platforms, value: tool.platforms.length ? tool.platforms.join(', ') : '—', mono: true },
+  { label: t.detail.metadata.languages, value: tool.availableLanguages.length ? tool.availableLanguages.join(', ').toUpperCase() : '—', mono: true },
+  { label: t.detail.metadata.stars, value: String(tool.repo.stars), mono: true },
+  { label: t.detail.metadata.updated, value: formatDate(tool.repo.pushedAt, locale), mono: true },
+  { label: t.detail.metadata.standard, value: tool.publiccodeVersion ? `v${tool.publiccodeVersion}` : '—', mono: true },
+];
+---
+
+<div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+  <a
+    href={localePath(locale, '/')}
+    class="inline-flex items-center gap-1.5 text-[13px] text-[var(--text-muted)] transition-colors hover:text-[var(--text-primary)]"
+  >
+    <ArrowLeft className="h-3.5 w-3.5" />
+    <span>{t.detail.back}</span>
+  </a>
+
+  <header class="mt-6 border-b border-[var(--border-hairline)] pb-8">
+    <div class="eyebrow mb-2 flex flex-wrap items-center gap-2">
+      <span class="inline-block h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
+      <span>{tool.org.handle}</span>
+      <span>·</span>
+      <span>{t.tiers[tool.org.tier]}</span>
+    </div>
+
+    <h1 class="text-3xl font-semibold tracking-[-0.03em] text-[var(--text-primary)] sm:text-4xl">
+      {tool.name}
+    </h1>
+    {tool.originalName && tool.originalName !== tool.name && (
+      <p class="mt-1 font-mono-tech text-[12.5px] text-[var(--text-muted)]">{tool.originalName}</p>
+    )}
+
+    <div class="mt-5 flex flex-wrap items-center gap-2.5">
+      <a
+        href={tool.url}
+        target="_blank"
+        rel="noreferrer"
+        class="inline-flex items-center gap-2 rounded-md border border-[var(--text-primary)] bg-[var(--text-primary)] px-3.5 py-2 text-[13px] font-medium text-[var(--bg-canvas)] transition-opacity hover:opacity-90"
+      >
+        <ExternalLink className="h-3.5 w-3.5" />
+        <span>{t.detail.openRepo}</span>
+      </a>
+      {tool.landingUrl && tool.landingUrl !== tool.url && (
+        <a
+          href={tool.landingUrl}
+          target="_blank"
+          rel="noreferrer"
+          class="inline-flex items-center gap-2 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-[13px] font-medium text-[var(--text-primary)] transition-colors hover:bg-[var(--bg-subtle)]"
+        >
+          <Globe className="h-3.5 w-3.5" />
+          <span>{t.detail.openLanding}</span>
+        </a>
+      )}
+      <a
+        href={tool.sourceYamlUrl}
+        target="_blank"
+        rel="noreferrer"
+        class="font-mono-tech inline-flex items-center gap-1.5 rounded-md border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3 py-2 text-[12px] text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
+      >
+        <FileCode2 className="h-3.5 w-3.5" />
+        <span>{t.detail.openYaml}</span>
+      </a>
+    </div>
+
+    <div class="mt-5 flex flex-wrap gap-1.5">
+      {tool.categories.map((cat) => (
+        <span class="font-mono-tech rounded-md bg-[var(--bg-subtle)] px-2.5 py-1 text-[11px] text-[var(--text-secondary)]">
+          {formatCategory(cat)}
+        </span>
+      ))}
+      {tool.ai.tags.map((tag) => (
+        <span class="font-mono-tech rounded-md border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-2 py-1 text-[11px] text-[var(--text-muted)]">
+          #{tag}
+        </span>
+      ))}
+    </div>
+  </header>
+
+  <div class="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-3">
+    <div class="lg:col-span-2">
+      <ToolDetailTabs
+        client:load
+        overviewLabel={t.detail.overviewTab}
+        yamlLabel={t.detail.yamlTab}
+        summaryLabel={t.detail.summaryLabel}
+        summaryText={tool.ai.summary[locale] || tool.shortDescription}
+        useCasesLabel={t.detail.useCasesLabel}
+        useCases={tool.ai.useCases[locale]}
+        featuresLabel={t.detail.featuresLabel}
+        features={tool.features}
+        longDescriptionLabel={t.detail.longDescriptionLabel}
+        longDescription={tool.longDescription}
+        rawYaml={tool.rawYaml}
+      />
+    </div>
+
+    <aside class="space-y-6">
+      <div class="card-flat p-5">
+        <h2 class="eyebrow mb-4">{t.detail.metadata.title}</h2>
+        <dl class="divide-y divide-[var(--border-hairline)] text-[13px]">
+          {metaRows.map((row) => (
+            <div class="flex items-start justify-between gap-4 py-2.5 first:pt-0 last:pb-0">
+              <dt class="shrink-0 text-[var(--text-muted)]">{row.label}</dt>
+              <dd
+                class={`text-right text-[var(--text-primary)] ${row.mono ? 'font-mono-tech text-[12px]' : 'font-medium'}`}
+              >
+                {row.value}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      {tool.usedBy.length > 0 && (
+        <div class="card-flat p-5">
+          <h2 class="eyebrow mb-3">{t.detail.usedBy}</h2>
+          <ul class="space-y-1.5 text-[13px] text-[var(--text-secondary)]">
+            {tool.usedBy.map((u) => (
+              <li>{u}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {tool.qualityIssues.length > 0 && (
+        <div class="rounded-lg border border-[var(--border-hairline)] bg-[var(--accent-soft)] p-5">
+          <h2 class="eyebrow mb-2 text-[var(--accent)]">{t.detail.issuesTitle}</h2>
+          <p class="mb-3 text-[12.5px] text-[var(--text-secondary)]">{t.detail.issuesHint}</p>
+          <ul class="space-y-1.5 font-mono-tech text-[11.5px] text-[var(--text-primary)]">
+            {tool.qualityIssues.map((code) => (
+              <li>· {t.sources.issueCodes[code as keyof typeof t.sources.issueCodes] ?? code}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </aside>
+  </div>
+</div>

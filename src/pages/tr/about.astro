@@ -1,0 +1,12 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AboutPageContent from '@/components/AboutPageContent.astro';
+import { getDictionary } from '@/i18n';
+
+const locale = 'tr' as const;
+const t = getDictionary(locale);
+---
+
+<BaseLayout title={`${t.nav.about} — ${t.brand}`} locale={locale} activeNav="about" alternatePath="/about/">
+  <AboutPageContent locale={locale} />
+</BaseLayout>

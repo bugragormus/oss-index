@@ -1,0 +1,297 @@
+{
+  "generatedAt": "2026-12-29T15:08:04.056Z",
+  "sourceIndexUrl": "https://github.com/swiss/index",
+  "totalTools": 127,
+  "totalOrgsScanned": 59,
+  "totalOrgsWithPubliccode": 23,
+  "enrichmentMode": "local",
+  "facets": {
+    "categories": [
+      {
+        "value": "application-development",
+        "count": 54
+      },
+      {
+        "value": "data-collection",
+        "count": 17
+      },
+      {
+        "value": "geographic-information-systems",
+        "count": 13
+      },
+      {
+        "value": "data-analytics",
+        "count": 12
+      },
+      {
+        "value": "document-management",
+        "count": 11
+      },
+      {
+        "value": "data-visualization",
+        "count": 10
+      },
+      {
+        "value": "identity-management",
+        "count": 10
+      },
+      {
+        "value": "design-system",
+        "count": 7
+      },
+      {
+        "value": "digital-citizenship",
+        "count": 7
+      },
+      {
+        "value": "other",
+        "count": 6
+      },
+      {
+        "value": "collaboration",
+        "count": 5
+      },
+      {
+        "value": "knowledge-management",
+        "count": 3
+      },
+      {
+        "value": "office",
+        "count": 3
+      },
+      {
+        "value": "website-builder",
+        "count": 2
+      },
+      {
+        "value": "agile-project-management",
+        "count": 1
+      },
+      {
+        "value": "design",
+        "count": 1
+      },
+      {
+        "value": "feedback-and-reviews-management",
+        "count": 1
+      },
+      {
+        "value": "grant-management",
+        "count": 1
+      },
+      {
+        "value": "it-security",
+        "count": 1
+      },
+      {
+        "value": "marketing",
+        "count": 1
+      },
+      {
+        "value": "predictive-analysis",
+        "count": 1
+      },
+      {
+        "value": "regulations-and-directives",
+        "count": 1
+      },
+      {
+        "value": "security",
+        "count": 1
+      }
+    ],
+    "licenseFamilies": [
+      {
+        "value": "Apache",
+        "count": 51
+      },
+      {
+        "value": "MIT",
+        "count": 39
+      },
+      {
+        "value": "AGPL",
+        "count": 21
+      },
+      {
+        "value": "BSD",
+        "count": 5
+      },
+      {
+        "value": "GPL",
+        "count": 5
+      },
+      {
+        "value": "Other",
+        "count": 4
+      },
+      {
+        "value": "Public Domain",
+        "count": 2
+      }
+    ],
+    "orgTiers": [
+      {
+        "value": "project",
+        "count": 65
+      },
+      {
+        "value": "federal",
+        "count": 36
+      },
+      {
+        "value": "cantonal-municipal",
+        "count": 26
+      }
+    ],
+    "softwareTypes": [
+      {
+        "value": "library",
+        "count": 55
+      },
+      {
+        "value": "standalone/web",
+        "count": 25
+      },
+      {
+        "value": "standalone/backend",
+        "count": 20
+      },
+      {
+        "value": "addon",
+        "count": 11
+      },
+      {
+        "value": "standalone/other",
+        "count": 11
+      },
+      {
+        "value": "standalone/desktop",
+        "count": 3
+      },
+      {
+        "value": "standalone/mobile",
+        "count": 2
+      }
+    ],
+    "languages": [
+      {
+        "value": "en",
+        "count": 125
+      },
+      {
+        "value": "de",
+        "count": 39
+      },
+      {
+        "value": "fr",
+        "count": 31
+      },
+      {
+        "value": "it",
+        "count": 28
+      },
+      {
+        "value": "de-ch",
+        "count": 15
+      },
+      {
+        "value": "rm",
+        "count": 5
+      },
+      {
+        "value": "fr-ch",
+        "count": 1
+      },
+      {
+        "value": "fr-fr",
+        "count": 1
+      },
+      {
+        "value": "it-ch",
+        "count": 1
+      }
+    ],
+    "repoLanguages": [
+      {
+        "value": "Java",
+        "count": 45
+      },
+      {
+        "value": "Python",
+        "count": 29
+      },
+      {
+        "value": "TypeScript",
+        "count": 16
+      },
+      {
+        "value": "R",
+        "count": 6
+      },
+      {
+        "value": "HTML",
+        "count": 4
+      },
+      {
+        "value": "C#",
+        "count": 3
+      },
+      {
+        "value": "CSS",
+        "count": 2
+      },
+      {
+        "value": "Kotlin",
+        "count": 2
+      },
+      {
+        "value": "Shell",
+        "count": 2
+      },
+      {
+        "value": "Turtle",
+        "count": 2
+      },
+      {
+        "value": "Vue",
+        "count": 2
+      },
+      {
+        "value": "C++",
+        "count": 1
+      },
+      {
+        "value": "FreeMarker",
+        "count": 1
+      },
+      {
+        "value": "Groovy",
+        "count": 1
+      },
+      {
+        "value": "JavaScript",
+        "count": 1
+      },
+      {
+        "value": "Jupyter Notebook",
+        "count": 1
+      },
+      {
+        "value": "Rust",
+        "count": 1
+      },
+      {
+        "value": "Swift",
+        "count": 1
+      }
+    ]
+  },
+  "validationSummary": {
+    "totalIssues": 18,
+    "missingCategories": 16,
+    "missingEnglishDescription": 2,
+    "missingLicense": 0,
+    "missingShortDescription": 0
+  }
+}

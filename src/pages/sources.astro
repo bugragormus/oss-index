@@ -1,0 +1,15 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import SourcesPageContent from '@/components/SourcesPageContent.astro';
+import { getDictionary } from '@/i18n';
+import { loadCatalogData, loadValidationReport } from '@/lib/data';
+
+const locale = 'en' as const;
+const t = getDictionary(locale);
+const { meta } = await loadCatalogData();
+const issues = await loadValidationReport();
+---
+
+<BaseLayout title={`${t.nav.sources} — ${t.brand}`} locale={locale} activeNav="sources" alternatePath="/tr/sources/">
+  <SourcesPageContent locale={locale} meta={meta} issues={issues} />
+</BaseLayout>

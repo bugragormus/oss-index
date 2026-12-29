@@ -1,0 +1,153 @@
+{
+  "generatedAt": "2026-12-29T15:08:04.056Z",
+  "totalIssues": 21,
+  "issues": [
+    {
+      "repo": "swisstopo/topo-satromo",
+      "org": "swisstopo",
+      "url": "https://raw.githubusercontent.com/swisstopo/topo-satromo/main/publiccode.yml",
+      "code": "invalid-yaml",
+      "message": "description.en.documentation: Expected string, received null"
+    },
+    {
+      "repo": "swisstopo/swissgeol-boreholes-dataextraction",
+      "org": "swisstopo",
+      "url": "https://raw.githubusercontent.com/swisstopo/swissgeol-boreholes-dataextraction/develop/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "DCC-BS/transcribo-frontend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/transcribo-frontend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "DCC-BS/text-mate-frontend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/text-mate-frontend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "swissgeo/web-portal",
+      "org": "swissgeo",
+      "url": "https://raw.githubusercontent.com/swissgeo/web-portal/develop/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "opendata-swiss/ogdch-handbook",
+      "org": "opendata-swiss",
+      "url": "https://raw.githubusercontent.com/opendata-swiss/ogdch-handbook/master/publiccode.yml",
+      "code": "invalid-yaml",
+      "message": "Unexpected scalar at node end at line 24, column 32:\n\n    longDescription: [Handbook](https://handbook.opendata.swiss) for opendata.s…\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"
+    },
+    {
+      "repo": "DCC-BS/bs-translator-frontend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/bs-translator-frontend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "metadata-swiss/I14Y",
+      "org": "metadata-swiss",
+      "url": "https://raw.githubusercontent.com/metadata-swiss/I14Y/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "DCC-BS/bs-translator-backend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/bs-translator-backend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "DCC-BS/transcribo-backend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/transcribo-backend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "blw-ofag-ufag/boschettissimo",
+      "org": "blw-ofag-ufag",
+      "url": "https://raw.githubusercontent.com/blw-ofag-ufag/boschettissimo/main/publiccode.yml",
+      "code": "missing-english-description",
+      "message": "Missing English description block."
+    },
+    {
+      "repo": "DCC-BS/bericht-frontend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/bericht-frontend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "DCC-BS/text-mate-backend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/text-mate-backend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "swisstopo/swissgeol-boreholes-photo-processor",
+      "org": "swisstopo",
+      "url": "https://raw.githubusercontent.com/swisstopo/swissgeol-boreholes-photo-processor/develop/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "swisstopo/swissgeol-ocr",
+      "org": "swisstopo",
+      "url": "https://raw.githubusercontent.com/swisstopo/swissgeol-ocr/develop/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "DCC-BS/bericht-backend",
+      "org": "DCC-BS",
+      "url": "https://raw.githubusercontent.com/DCC-BS/bericht-backend/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "opendata-swiss/ogdch_checker",
+      "org": "opendata-swiss",
+      "url": "https://raw.githubusercontent.com/opendata-swiss/ogdch_checker/main/publiccode.yml",
+      "code": "invalid-yaml",
+      "message": "description.features: Expected object, received array"
+    },
+    {
+      "repo": "agroscope-ch/sour-rot",
+      "org": "agroscope-ch",
+      "url": "https://raw.githubusercontent.com/agroscope-ch/sour-rot/master/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "republique-et-canton-de-geneve/ge-televerse-back",
+      "org": "republique-et-canton-de-geneve",
+      "url": "https://raw.githubusercontent.com/republique-et-canton-de-geneve/ge-televerse-back/opensource/publiccode.yml",
+      "code": "missing-english-description",
+      "message": "Missing English description block."
+    },
+    {
+      "repo": "swisstopo/swissgeol-assets-dataextraction",
+      "org": "swisstopo",
+      "url": "https://raw.githubusercontent.com/swisstopo/swissgeol-assets-dataextraction/develop/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    },
+    {
+      "repo": "swisstopo/swissgeol-lexic-cv-interface",
+      "org": "swisstopo",
+      "url": "https://raw.githubusercontent.com/swisstopo/swissgeol-lexic-cv-interface/main/publiccode.yml",
+      "code": "missing-categories",
+      "message": "publiccode.yml has no categories field."
+    }
+  ]
+}
