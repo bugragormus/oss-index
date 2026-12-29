@@ -8,15 +8,16 @@ export async function getStaticPaths() {
   const { tools } = await loadCatalogData();
   return tools.map((tool) => ({
     params: { slug: tool.slug },
-    props: { tool },
+    props: { tool, allTools: tools },
   }));
 }
 
 interface Props {
   tool: CatalogTool;
+  allTools: CatalogTool[];
 }
 
-const { tool } = Astro.props;
+const { tool, allTools } = Astro.props;
 const locale = 'tr' as const;
 ---
 
@@ -27,5 +28,5 @@ const locale = 'tr' as const;
   activeNav="catalog"
   alternatePath={`/tools/${tool.slug}/`}
 >
-  <ToolDetailContent tool={tool} locale={locale} />
+  <ToolDetailContent tool={tool} allTools={allTools} locale={locale} />
 </BaseLayout>

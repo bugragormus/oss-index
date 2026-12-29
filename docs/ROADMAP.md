@@ -19,9 +19,12 @@ Keep this checklist updated at the end of every session so any future chat or ag
 - [x] Create public GitHub repo `bugragormus/oss-index` and push
 - [x] Deploy to Cloudflare (`https://oss.bugragormus.dev`)
 
-## v2 (Future Ideas)
+## v2 (Completed & Future Ideas)
+- [x] Pre-computed build-time local embeddings (`Xenova/all-MiniLM-L6-v2`, zero API keys) for semantic "Similar tools"
+- [x] Side-by-side comparison mode (up to 3 tools) with floating dark-ink tray & monograph matrix modal
+- [x] Interactive Swiss-style proportional Publisher Tier & License distribution bars
+- [x] Clean non-hybrid TR summaries with honest `EN` source language badge
 - [ ] GitLab org scanning expansion (e.g. `gitlab.com/swiss-armed-forces`, `gitlabext.wsl.ch/safe`)
 - [ ] Optional user-exported bookmarks / shortlist comparison view (localStorage only)
 - [ ] Data-quality scorecards & direct "Open Fix PR" templates for invalid `publiccode.yml` files
-- [ ] Pre-computed build-time embeddings / semantic search option (still zero runtime LLM cost)
-- [ ] Open-source PRs to Swiss repos missing `categories` or English descriptions
+- [ ] Open-source PRs submitted to `opendata-swiss/ogdch-handbook` and `swisstopo/topo-satromo` (branches pushed)

@@ -58,9 +58,11 @@ export interface CatalogTool {
   enrichmentMode: 'local' | 'llm';
   ai: {
     summary: LocalizedText;
+    summaryFallbackTr?: boolean;
     tags: string[];
     useCases: LocalizedList;
   };
+  similarIds?: string[];
   qualityIssues: string[];
 }
 

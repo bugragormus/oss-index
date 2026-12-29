@@ -54,8 +54,9 @@
     "ai": {
       "summary": {
         "en": "Delivering HTML structures, CSS assets and design elements to build frontends for the Swiss Administration websites.",
-        "tr": "Bundeskanzlei tarafından geliştirilen tasarım sistemi ve UI bileşenleri odaklı kütüphane / paket. Delivering HTML structures, CSS assets and design elements to build frontends for the Swiss Administration websites."
+        "tr": "Delivering HTML structures, CSS assets and design elements to build frontends for the Swiss Administration websites."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "design-system",
         "design",
@@ -74,7 +75,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-oss-catalog",
+      "statistikzh-leu",
+      "swiss-fch-libraries",
+      "oblique-bit-oblique"
+    ]
   },
   {
     "id": "machinelearningzh-audio-transcription",
@@ -141,8 +148,9 @@
     "ai": {
       "summary": {
         "en": "Transcribe any audio or video file.",
-        "tr": "Zurich tarafından geliştirilen kamu yazılımı odaklı masaüstü uygulaması. Transcribe any audio or video file."
+        "tr": "Transcribe any audio or video file."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "audio-transcription",
         "machine-learning",
@@ -160,7 +168,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "dcc-bs-transcribo-backend",
+      "dcc-bs-transcribo-frontend",
+      "dcc-bs-bs-translator-frontend",
+      "dcc-bs-bs-translator-backend"
+    ]
   },
   {
     "id": "kadas-albireo-kadas-albireo2",
@@ -227,8 +241,9 @@
     "ai": {
       "summary": {
         "en": "KADAS is a standard application used by the armed forces to work with digital maps and geoinformation.",
-        "tr": "Groupement Défense tarafından geliştirilen veri analitiği ve görselleştirme odaklı masaüstü uygulaması. KADAS is a standard application used by the armed forces to work with digital maps and geoinformation."
+        "tr": "KADAS is a standard application used by the armed forces to work with digital maps and geoinformation."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "data-collection",
@@ -246,7 +261,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendatazurich-ckan-frontend",
+      "swisstopo-swissgeol-assets-suite",
+      "opendata-swiss-ckanext-ogdchcommands",
+      "visualize-admin-visualization-tool"
+    ]
   },
   {
     "id": "machinelearningzh-simply-simplify-language",
@@ -328,8 +349,9 @@
     "ai": {
       "summary": {
         "en": "Use LLMs to simplify your institutional communication.",
-        "tr": "Zurich tarafından geliştirilen office odaklı web uygulaması. Use LLMs to simplify your institutional communication."
+        "tr": "Use LLMs to simplify your institutional communication."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "office",
         "accessibility",
@@ -349,7 +371,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-simply-simplify-language-api",
+      "machinelearningzh-zix-understandability-index",
+      "machinelearningzh-ai-chat",
+      "machinelearningzh-document-research-tool"
+    ]
   },
   {
     "id": "swisstopo-swissgeol-viewer-suite",
@@ -423,8 +451,9 @@
     "ai": {
       "summary": {
         "en": "3D-Web-Viewer for geological data in Switzerland.",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen CBS ve haritalama odaklı web uygulaması. 3D-Web-Viewer for geological data in Switzerland."
+        "tr": "3D-Web-Viewer for geological data in Switzerland."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "data-visualization",
@@ -444,7 +473,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swisstopo-swissgeol-assets-suite",
+      "swissgeo-web-portal",
+      "swisstopo-swissgeol-lexic-cv-interface",
+      "swisstopo-swissgeol-boreholes-suite"
+    ]
   },
   {
     "id": "visualize-admin-visualization-tool",
@@ -512,8 +547,9 @@
     "ai": {
       "summary": {
         "en": "Visualize is an application that allows you to create and embed visualisations from any dataset provided by the LINDAS Linked Data Service.",
-        "tr": "Federal Office for the Environment (FOEN) tarafından geliştirilen data visualization odaklı web uygulaması. Visualize is an application that allows you to create and embed visualisations from any dataset provided by the LINDAS Linked Data Service."
+        "tr": "Visualize is an application that allows you to create and embed visualisations from any dataset provided by the LINDAS Linked Data Service."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-visualization",
         "data",
@@ -535,7 +571,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "blw-ofag-ufag-system-map",
+      "blw-ofag-ufag-system-map-backend",
+      "kanton-bern-oerebviewer",
+      "swiss-fch-cube"
+    ]
   },
   {
     "id": "swiyu-admin-ch-eidch-android-wallet",
@@ -605,8 +647,9 @@
     "ai": {
       "summary": {
         "en": "Android Wallet App for the swiyu Trust Infrastructure",
-        "tr": "Bundesamt für Justiz tarafından geliştirilen digital citizenship odaklı mobil uygulama. Android Wallet App for the swiyu Trust Infrastructure"
+        "tr": "Android Wallet App for the swiyu Trust Infrastructure"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "digital-citizenship",
         "identity-management",
@@ -626,7 +669,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiyu-admin-ch-eidch-ios-wallet",
+      "swiyu-admin-ch-swiyu-wallet-shared-kmp",
+      "swiyu-admin-ch-swiyu-verifier",
+      "swiyu-admin-ch-swiyu-issuer"
+    ]
   },
   {
     "id": "swiss-opensource-guidelines",
@@ -690,8 +739,9 @@
     "ai": {
       "summary": {
         "en": "This repository contains evolving drafts of guidelines and tools to support the Federal Administration in publishing open source code.",
-        "tr": "Bundeskanzlei tarafından geliştirilen belge ve PDF/OCR yönetimi odaklı açık kaynak araç. This repository contains evolving drafts of guidelines and tools to support the Federal Administration in publishing open source code."
+        "tr": "This repository contains evolving drafts of guidelines and tools to support the Federal Administration in publishing open source code."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "document-management",
         "guidelines",
@@ -712,7 +762,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-oss-catalog",
+      "swiss-fch-libraries",
+      "metadata-swiss-i14y",
+      "jeap-admin-ch-jeap-governance-service"
+    ]
   },
   {
     "id": "swiyu-admin-ch-eidch-ios-wallet",
@@ -782,8 +838,9 @@
     "ai": {
       "summary": {
         "en": "iOS Wallet App for the swiyu Trust Infrastructure",
-        "tr": "Bundesamt für Justiz tarafından geliştirilen digital citizenship odaklı mobil uygulama. iOS Wallet App for the swiyu Trust Infrastructure"
+        "tr": "iOS Wallet App for the swiyu Trust Infrastructure"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "digital-citizenship",
         "identity-management",
@@ -803,7 +860,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiyu-admin-ch-eidch-android-wallet",
+      "swiyu-admin-ch-swiyu-wallet-shared-kmp",
+      "swiyu-admin-ch-swiyu-verifier",
+      "swiyu-admin-ch-swiyu-issuer"
+    ]
   },
   {
     "id": "swisstopo-swissgeol-boreholes-dataextraction",
@@ -867,8 +930,9 @@
     "ai": {
       "summary": {
         "en": "Pipeline to extract structured data from borehole profiles in PDF files and return extracted coordinates, depths, and material descriptions as JSON.",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen CBS ve haritalama odaklı backend servisi / API. Pipeline to extract structured data from borehole profiles in PDF files and return extracted coordinates, depths, and material descriptions as JSON."
+        "tr": "Pipeline to extract structured data from borehole profiles in PDF files and return extracted coordinates, depths, and material descriptions as JSON."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "document-management",
@@ -892,6 +956,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "swisstopo-swissgeol-boreholes-suite",
+      "swisstopo-swissgeol-boreholes-photo-processor",
+      "swisstopo-swissgeol-assets-dataextraction",
+      "swisstopo-swissgeol-assets-suite"
     ]
   },
   {
@@ -953,8 +1023,9 @@
     "ai": {
       "summary": {
         "en": "Generic Verifier Service for Verifiable Credentials of the swiyu Trust Infrastructure",
-        "tr": "Bundesamt für Justiz tarafından geliştirilen digital citizenship odaklı backend servisi / API. Generic Verifier Service for Verifiable Credentials of the swiyu Trust Infrastructure"
+        "tr": "Generic Verifier Service for Verifiable Credentials of the swiyu Trust Infrastructure"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "digital-citizenship",
         "identity-management",
@@ -971,7 +1042,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiyu-admin-ch-swiyu-issuer",
+      "swiyu-admin-ch-eidch-android-wallet",
+      "swiyu-admin-ch-eidch-ios-wallet",
+      "swiyu-admin-ch-didtoolbox-java"
+    ]
   },
   {
     "id": "swiss-oss-catalog",
@@ -1032,8 +1109,9 @@
     "ai": {
       "summary": {
         "en": "Open Source Software Catalogue based on the Public Code standard.",
-        "tr": "Bundeskanzlei tarafından geliştirilen veri toplama ve kataloglama odaklı web uygulaması. Open Source Software Catalogue based on the Public Code standard."
+        "tr": "Open Source Software Catalogue based on the Public Code standard."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "collaboration",
@@ -1050,7 +1128,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-opensource-guidelines",
+      "metadata-swiss-i14y",
+      "swiss-designsystem",
+      "swiss-fch-cube"
+    ]
   },
   {
     "id": "republique-et-canton-de-geneve-retrogemini",
@@ -1127,8 +1211,9 @@
     "ai": {
       "summary": {
         "en": "Self-hosted, real-time collaborative retrospectives and team health checks",
-        "tr": "Genève tarafından geliştirilen agile project management odaklı web uygulaması. Self-hosted, real-time collaborative retrospectives and team health checks"
+        "tr": "Self-hosted, real-time collaborative retrospectives and team health checks"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "agile-project-management",
         "collaboration",
@@ -1150,7 +1235,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-deploymentlog-service",
+      "jeap-admin-ch-jeap-renovate-presets",
+      "jeap-admin-ch-jeap-reaction-observer",
+      "jme-admin-ch-jme-monitor-example"
+    ]
   },
   {
     "id": "swiss-armed-forces-loom",
@@ -1220,8 +1311,9 @@
     "ai": {
       "summary": {
         "en": "Loom is an open-source document analysis platform that lets you import, search, analyze, and export documents from a single deployment.",
-        "tr": "Defence Group tarafından geliştirilen it security odaklı açık kaynak araç. Loom is an open-source document analysis platform that lets you import, search, analyze, and export documents from a single deployment."
+        "tr": "Loom is an open-source document analysis platform that lets you import, search, analyze, and export documents from a single deployment."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "it-security",
         "data-analytics",
@@ -1243,7 +1335,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-deep-research",
+      "machinelearningzh-document-research-tool",
+      "swisstopo-swissgeol-assets-dataextraction",
+      "swisstopo-swissgeol-assets-suite"
+    ]
   },
   {
     "id": "geoadmin-service-stac",
@@ -1312,8 +1410,9 @@
     "ai": {
       "summary": {
         "en": "The STAC API to interact with Swiss federal geodata",
-        "tr": "Federal Office of Topography tarafından geliştirilen CBS ve haritalama odaklı web uygulaması. The STAC API to interact with Swiss federal geodata"
+        "tr": "The STAC API to interact with Swiss federal geodata"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "django",
@@ -1335,7 +1434,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "metadata-swiss-i14y",
+      "sfoe-drillapi",
+      "swissgeo-web-portal",
+      "opendata-swiss-ckanext-geocat"
+    ]
   },
   {
     "id": "swiyu-admin-ch-swiyu-issuer",
@@ -1396,8 +1501,9 @@
     "ai": {
       "summary": {
         "en": "Generic Issuer Service for Verifiable Credentials of the swiyu Trust Infrastructure",
-        "tr": "Bundesamt für Justiz tarafından geliştirilen digital citizenship odaklı backend servisi / API. Generic Issuer Service for Verifiable Credentials of the swiyu Trust Infrastructure"
+        "tr": "Generic Issuer Service for Verifiable Credentials of the swiyu Trust Infrastructure"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "digital-citizenship",
         "identity-management",
@@ -1414,7 +1520,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiyu-admin-ch-swiyu-verifier",
+      "swiyu-admin-ch-eidch-android-wallet",
+      "swiyu-admin-ch-eidch-ios-wallet",
+      "swiyu-admin-ch-didtoolbox-java"
+    ]
   },
   {
     "id": "machinelearningzh-deep-research",
@@ -1490,8 +1602,9 @@
     "ai": {
       "summary": {
         "en": "Powerful, automated research and analysis across your own document collections.",
-        "tr": "Zurich tarafından geliştirilen belge ve PDF/OCR yönetimi odaklı açık kaynak araç. Powerful, automated research and analysis across your own document collections."
+        "tr": "Powerful, automated research and analysis across your own document collections."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "document-management",
         "deep-research",
@@ -1511,7 +1624,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-document-research-tool",
+      "swisstopo-swissgeol-assets-suite",
+      "swiss-armed-forces-loom",
+      "swisstopo-swissgeol-assets-dataextraction"
+    ]
   },
   {
     "id": "swiyu-admin-ch-didtoolbox-java",
@@ -1577,8 +1696,9 @@
     "ai": {
       "summary": {
         "en": "Toolbox for the creation, update or deactivation of Decentralized Identifiers (DIDs)",
-        "tr": "Bundesamt für Justiz tarafından geliştirilen digital citizenship odaklı backend servisi / API. Toolbox for the creation, update or deactivation of Decentralized Identifiers (DIDs)"
+        "tr": "Toolbox for the creation, update or deactivation of Decentralized Identifiers (DIDs)"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "digital-citizenship",
         "identity-management",
@@ -1600,7 +1720,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiyu-admin-ch-didresolver",
+      "swiyu-admin-ch-swiyu-verifier",
+      "swiyu-admin-ch-swiyu-issuer",
+      "swiyu-admin-ch-eidch-android-wallet"
+    ]
   },
   {
     "id": "swisstopo-swissgeol-boreholes-suite",
@@ -1677,8 +1803,9 @@
     "ai": {
       "summary": {
         "en": "A web-based application designed for the efficient, structured, and standardized collection of geological drilling data.",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen veri toplama ve kataloglama odaklı web uygulaması. A web-based application designed for the efficient, structured, and standardized collection of geological drilling data."
+        "tr": "A web-based application designed for the efficient, structured, and standardized collection of geological drilling data."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "geographic-information-systems",
@@ -1700,7 +1827,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swisstopo-swissgeol-assets-suite",
+      "swisstopo-swissgeol-boreholes-dataextraction",
+      "swisstopo-swissgeol-boreholes-photo-processor",
+      "swisstopo-swissgeol-viewer-suite"
+    ]
   },
   {
     "id": "kanton-bern-oerebviewer",
@@ -1759,8 +1892,9 @@
     "ai": {
       "summary": {
         "en": "Source code to setup a viewer for the cadastre of public law restrictions on landownership",
-        "tr": "Bern tarafından geliştirilen data visualization odaklı web uygulaması. Source code to setup a viewer for the cadastre of public law restrictions on landownership"
+        "tr": "Source code to setup a viewer for the cadastre of public law restrictions on landownership"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-visualization",
         "vue",
@@ -1776,7 +1910,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "visualize-admin-visualization-tool",
+      "swissgeo-web-portal",
+      "swisstopo-swissgeol-assets-suite",
+      "swisstopo-swissgeol-viewer-suite"
+    ]
   },
   {
     "id": "machinelearningzh-document-research-tool",
@@ -1853,8 +1993,9 @@
     "ai": {
       "summary": {
         "en": "Perform intelligent research over document collections using hybrid search and LLMs.",
-        "tr": "Zurich tarafından geliştirilen belge ve PDF/OCR yönetimi odaklı açık kaynak araç. Perform intelligent research over document collections using hybrid search and LLMs."
+        "tr": "Perform intelligent research over document collections using hybrid search and LLMs."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "document-management",
         "llms",
@@ -1874,7 +2015,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-deep-research",
+      "machinelearningzh-ai-chat",
+      "swiss-armed-forces-loom",
+      "swisstopo-swissgeol-ocr"
+    ]
   },
   {
     "id": "machinelearningzh-zix-understandability-index",
@@ -1953,8 +2100,9 @@
     "ai": {
       "summary": {
         "en": "Get a practical estimate of how easy a German text is to understand with this Python package.",
-        "tr": "Zurich tarafından geliştirilen office odaklı kütüphane / paket. Get a practical estimate of how easy a German text is to understand with this Python package."
+        "tr": "Get a practical estimate of how easy a German text is to understand with this Python package."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "office",
         "cefr",
@@ -1976,7 +2124,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-simply-simplify-language",
+      "machinelearningzh-simply-simplify-language-api",
+      "machinelearningzh-audio-transcription",
+      "machinelearningzh-ai-chat"
+    ]
   },
   {
     "id": "oblique-bit-oblique",
@@ -2057,8 +2211,9 @@
     "ai": {
       "summary": {
         "en": "Oblique is the unified frontend ecosystem of the Swiss Confederation",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Oblique is the unified frontend ecosystem of the Swiss Confederation"
+        "tr": "Oblique is the unified frontend ecosystem of the Swiss Confederation"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "typescript",
@@ -2078,7 +2233,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "oblique-bit-oblique-stackblitz",
+      "statistikzh-leu",
+      "swissgeo-web-portal",
+      "swiss-designsystem"
+    ]
   },
   {
     "id": "dcc-bs-transcribo-frontend",
@@ -2142,8 +2303,9 @@
     "ai": {
       "summary": {
         "en": "Transcribo is a modern web application for audio and video transcription with advanced editing capabilities.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen tasarım sistemi ve UI bileşenleri odaklı web uygulaması. Transcribo is a modern web application for audio and video transcription with advanced editing capabilities."
+        "tr": "Transcribo is a modern web application for audio and video transcription with advanced editing capabilities."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "design-system",
         "frontend",
@@ -2163,6 +2325,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-transcribo-backend",
+      "machinelearningzh-audio-transcription",
+      "dcc-bs-bs-translator-frontend",
+      "dcc-bs-bs-translator-backend"
     ]
   },
   {
@@ -2227,8 +2395,9 @@
     "ai": {
       "summary": {
         "en": "Spring Boot starters that pre-configure and standardise logging, monitoring, security and other cross-cutting concerns for jEAP-based apps",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Spring Boot starters that pre-configure and standardise logging, monitoring, security and other cross-cutting concerns for jEAP-based apps"
+        "tr": "Spring Boot starters that pre-configure and standardise logging, monitoring, security and other cross-cutting concerns for jEAP-based apps"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -2249,7 +2418,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-boot-config-aws-starter",
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-deploymentlog-service",
+      "jeap-admin-ch-jeap-internal-spring-boot-parent"
+    ]
   },
   {
     "id": "dcc-bs-text-mate-frontend",
@@ -2313,8 +2488,9 @@
     "ai": {
       "summary": {
         "en": "TextMate is a modern web application for advanced text editing and document validation.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen belge ve PDF/OCR yönetimi odaklı web uygulaması. TextMate is a modern web application for advanced text editing and document validation."
+        "tr": "TextMate is a modern web application for advanced text editing and document validation."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "document-management",
         "design-system",
@@ -2329,13 +2505,19 @@
           "Reference implementation from DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS)"
         ],
         "tr": [
-          "MIT-0 lisansı ile kuruma özel olarak kurup uyarlama",
+          "MIT-0 lisansı ile belge ve PDF/OCR yönetimi amaçlı kurulum ve uyarlama",
           "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS) için referans uygulama incelemesi"
         ]
       }
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-text-mate-backend",
+      "dcc-bs-bs-translator-frontend",
+      "dcc-bs-transcribo-frontend",
+      "dcc-bs-bs-translator-backend"
     ]
   },
   {
@@ -2411,8 +2593,9 @@
     "ai": {
       "summary": {
         "en": "Easily create high quality dataset descriptions – with a little help from ✨ AI",
-        "tr": "Zurich tarafından geliştirilen veri toplama ve kataloglama odaklı açık kaynak araç. Easily create high quality dataset descriptions – with a little help from ✨ AI"
+        "tr": "Easily create high quality dataset descriptions – with a little help from ✨ AI"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "ai",
@@ -2432,7 +2615,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "metadata-swiss-i14y",
+      "opendatazurich-ckanext-stadtzh-losdharvest",
+      "machinelearningzh-deep-research",
+      "opendata-swiss-ckanext-ogdchcommands"
+    ]
   },
   {
     "id": "swissgeo-web-portal",
@@ -2497,8 +2686,9 @@
     "ai": {
       "summary": {
         "en": "A web application to explore official geospatial data from the Swiss Confederation and the cantons on a map and through a catalogue.",
-        "tr": "Federal Office of Topography (swisstopo) tarafından geliştirilen CBS ve haritalama odaklı web uygulaması. A web application to explore official geospatial data from the Swiss Confederation and the cantons on a map and through a catalogue."
+        "tr": "A web application to explore official geospatial data from the Swiss Confederation and the cantons on a map and through a catalogue."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "data-collection",
@@ -2520,6 +2710,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "swisstopo-swissgeol-assets-suite",
+      "swisstopo-swissgeol-lexic-cv-interface",
+      "swisstopo-swissgeol-viewer-suite",
+      "swisstopo-swissgeol-boreholes-suite"
     ]
   },
   {
@@ -2594,8 +2790,9 @@
     "ai": {
       "summary": {
         "en": "An AI chat app you can host yourself, with support for document uploads.",
-        "tr": "Zurich tarafından geliştirilen knowledge management odaklı açık kaynak araç. An AI chat app you can host yourself, with support for document uploads."
+        "tr": "An AI chat app you can host yourself, with support for document uploads."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "knowledge-management",
         "ai-chatbot",
@@ -2617,7 +2814,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-document-research-tool",
+      "machinelearningzh-simply-simplify-language",
+      "machinelearningzh-deep-research",
+      "machinelearningzh-simply-simplify-language-api"
+    ]
   },
   {
     "id": "swiyu-admin-ch-didresolver",
@@ -2679,8 +2882,9 @@
     "ai": {
       "summary": {
         "en": "DID Resolver for did:tdw and did:webvh methods",
-        "tr": "Bundesamt für Justiz tarafından geliştirilen digital citizenship odaklı backend servisi / API. DID Resolver for did:tdw and did:webvh methods"
+        "tr": "DID Resolver for did:tdw and did:webvh methods"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "digital-citizenship",
         "identity-management",
@@ -2699,7 +2903,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiyu-admin-ch-didtoolbox-java",
+      "swiyu-admin-ch-swiyu-issuer",
+      "swiyu-admin-ch-swiyu-verifier",
+      "machinelearningzh-deep-research"
+    ]
   },
   {
     "id": "dcc-bs-bs-translator-frontend",
@@ -2764,8 +2974,9 @@
     "ai": {
       "summary": {
         "en": "BS Translator is a modern web application for advanced text translation using LLMs with file processing capabilities.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen tasarım sistemi ve UI bileşenleri odaklı web uygulaması. BS Translator is a modern web application for advanced text translation using LLMs with file processing capabilities."
+        "tr": "BS Translator is a modern web application for advanced text translation using LLMs with file processing capabilities."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "design-system",
         "data-analytics",
@@ -2785,6 +2996,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-bs-translator-backend",
+      "dcc-bs-transcribo-backend",
+      "dcc-bs-transcribo-frontend",
+      "dcc-bs-text-mate-backend"
     ]
   },
   {
@@ -2850,8 +3067,9 @@
     "ai": {
       "summary": {
         "en": "Swiss interoperability platform metadata catalog for public-sector datasets, APIs, and government services",
-        "tr": "Federal Statistical Office (FSO) tarafından geliştirilen veri toplama ve kataloglama odaklı web uygulaması. Swiss interoperability platform metadata catalog for public-sector datasets, APIs, and government services"
+        "tr": "Swiss interoperability platform metadata catalog for public-sector datasets, APIs, and government services"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "collaboration",
@@ -2871,6 +3089,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "machinelearningzh-ogd-ai-metafairy",
+      "swiss-fch-cube",
+      "swiss-oss-catalog",
+      "swisstopo-swissgeol-assets-suite"
     ]
   },
   {
@@ -2929,8 +3153,9 @@
     "ai": {
       "summary": {
         "en": "A set of .NET components creating cube.link conform datasets.",
-        "tr": "Bundeskanzlei tarafından geliştirilen veri toplama ve kataloglama odaklı kütüphane / paket. A set of .NET components creating cube.link conform datasets."
+        "tr": "A set of .NET components creating cube.link conform datasets."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "library",
@@ -2945,7 +3170,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "visualize-admin-visualization-tool",
+      "swiss-fch-libraries",
+      "metadata-swiss-i14y",
+      "blw-ofag-ufag-system-map"
+    ]
   },
   {
     "id": "swiss-trustbroker-swiss",
@@ -3012,8 +3243,9 @@
     "ai": {
       "summary": {
         "en": "OIDC and SAML federator",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen identity management odaklı web uygulaması. OIDC and SAML federator"
+        "tr": "OIDC and SAML federator"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "identity-management",
         "java",
@@ -3034,7 +3266,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-doc-trustbroker-swiss",
+      "swiss-gitops-trustbroker-swiss",
+      "swiyu-admin-ch-swiyu-verifier",
+      "swiyu-admin-ch-swiyu-issuer"
+    ]
   },
   {
     "id": "swisstopo-swissgeol-assets-suite",
@@ -3104,8 +3342,9 @@
     "ai": {
       "summary": {
         "en": "Web application enabling the simple, structured, and harmonized recording and management of geological assets.",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen veri toplama ve kataloglama odaklı web uygulaması. Web application enabling the simple, structured, and harmonized recording and management of geological assets."
+        "tr": "Web application enabling the simple, structured, and harmonized recording and management of geological assets."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "geographic-information-systems",
@@ -3127,7 +3366,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swisstopo-swissgeol-boreholes-suite",
+      "swisstopo-swissgeol-lexic-cv-interface",
+      "swissgeo-web-portal",
+      "swisstopo-swissgeol-assets-dataextraction"
+    ]
   },
   {
     "id": "dcc-bs-bs-translator-backend",
@@ -3192,8 +3437,9 @@
     "ai": {
       "summary": {
         "en": "BS Translator is a modern web application for advanced text translation using LLMs with file processing capabilities.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen tasarım sistemi ve UI bileşenleri odaklı backend servisi / API. BS Translator is a modern web application for advanced text translation using LLMs with file processing capabilities."
+        "tr": "BS Translator is a modern web application for advanced text translation using LLMs with file processing capabilities."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "design-system",
         "data-analytics",
@@ -3213,6 +3459,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-bs-translator-frontend",
+      "dcc-bs-transcribo-backend",
+      "dcc-bs-text-mate-backend",
+      "dcc-bs-transcribo-frontend"
     ]
   },
   {
@@ -3277,8 +3529,9 @@
     "ai": {
       "summary": {
         "en": "Transcribo is a modern web application for audio and video transcription with advanced editing capabilities.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen veri analitiği ve görselleştirme odaklı backend servisi / API. Transcribo is a modern web application for audio and video transcription with advanced editing capabilities."
+        "tr": "Transcribo is a modern web application for audio and video transcription with advanced editing capabilities."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "backend",
@@ -3298,6 +3551,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-transcribo-frontend",
+      "machinelearningzh-audio-transcription",
+      "dcc-bs-bericht-backend",
+      "dcc-bs-bs-translator-backend"
     ]
   },
   {
@@ -3366,8 +3625,9 @@
     "ai": {
       "summary": {
         "en": "Predict votes and detect anomalies using R.",
-        "tr": "Zurich tarafından geliştirilen predictive analysis odaklı kütüphane / paket. Predict votes and detect anomalies using R."
+        "tr": "Predict votes and detect anomalies using R."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "predictive-analysis",
         "r",
@@ -3385,7 +3645,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-extra-parliamentary-bodies-management",
+      "metadata-swiss-i14y",
+      "machinelearningzh-ogd-ai-metafairy",
+      "swiss-fch-cube"
+    ]
   },
   {
     "id": "opendata-swiss-ckanext-switzerland-ng",
@@ -3446,8 +3712,9 @@
     "ai": {
       "summary": {
         "en": "CKAN extension implementing Swiss DCAT-AP profile and templates for opendata.swiss",
-        "tr": "opendata-swiss tarafından geliştirilen veri toplama ve kataloglama odaklı eklenti. CKAN extension implementing Swiss DCAT-AP profile and templates for opendata.swiss"
+        "tr": "CKAN extension implementing Swiss DCAT-AP profile and templates for opendata.swiss"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "python",
@@ -3466,7 +3733,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendata-swiss-ckanext-dcatapchharvest",
+      "opendata-swiss-ckanext-switzerland-users",
+      "opendata-swiss-ckanext-geocat",
+      "opendatazurich-ckan-frontend"
+    ]
   },
   {
     "id": "opendatazurich-ckanext-stadtzh-theme",
@@ -3529,8 +3802,9 @@
     "ai": {
       "summary": {
         "en": "CKAN extension implementing theme for the OGD portal of the City of Zurich (https://data.stadt-zuerich.ch/)",
-        "tr": "opendatazurich tarafından geliştirilen data visualization odaklı eklenti. CKAN extension implementing theme for the OGD portal of the City of Zurich (https://data.stadt-zuerich.ch/)"
+        "tr": "CKAN extension implementing theme for the OGD portal of the City of Zurich (https://data.stadt-zuerich.ch/)"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-visualization",
         "data-collection",
@@ -3551,7 +3825,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendatazurich-ckan-frontend",
+      "opendata-swiss-ckanext-switzerland-ng",
+      "opendatazurich-ckanext-stadtzh-harvest",
+      "opendatazurich-ckanext-stadtzh-losdharvest"
+    ]
   },
   {
     "id": "statistikzh-leu",
@@ -3614,8 +3894,9 @@
     "ai": {
       "summary": {
         "en": "A UI component library based on the design system of the canton of zurich.",
-        "tr": "Zurich tarafından geliştirilen tasarım sistemi ve UI bileşenleri odaklı kütüphane / paket. A UI component library based on the design system of the canton of zurich."
+        "tr": "A UI component library based on the design system of the canton of zurich."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "design-system",
         "website-builder",
@@ -3637,7 +3918,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-designsystem",
+      "oblique-bit-oblique",
+      "opendatazurich-ckanext-stadtzh-theme",
+      "swissgeo-web-portal"
+    ]
   },
   {
     "id": "blw-ofag-ufag-boschettissimo",
@@ -3696,8 +3983,9 @@
     "ai": {
       "summary": {
         "en": "Automatisierte Erfassung und ökologische Bewertung von Bäumen mittels Fernerkundungs- und Geodaten",
-        "tr": "Federal Office for Agriculture (FOAG) tarafından geliştirilen veri analitiği ve görselleştirme odaklı açık kaynak araç. Automatisierte Erfassung und ökologische Bewertung von Bäumen mittels Fernerkundungs- und Geodaten"
+        "tr": "Automatisierte Erfassung und ökologische Bewertung von Bäumen mittels Fernerkundungs- und Geodaten"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "r",
@@ -3717,6 +4005,12 @@
     },
     "qualityIssues": [
       "missing-english-description"
+    ],
+    "similarIds": [
+      "agridata-ch-frontend",
+      "agridata-ch-backend",
+      "agroscope-ch-srppphist",
+      "swisstopo-swissgeol-assets-suite"
     ]
   },
   {
@@ -3781,8 +4075,9 @@
     "ai": {
       "summary": {
         "en": "Bericht Generator is a modern web application for creating comprehensive reports with multimedia content.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen tasarım sistemi ve UI bileşenleri odaklı web uygulaması. Bericht Generator is a modern web application for creating comprehensive reports with multimedia content."
+        "tr": "Bericht Generator is a modern web application for creating comprehensive reports with multimedia content."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "design-system",
         "data-analytics",
@@ -3797,13 +4092,19 @@
           "Reference implementation from DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS)"
         ],
         "tr": [
-          "MIT-0 lisansı ile kuruma özel olarak kurup uyarlama",
+          "MIT-0 lisansı ile tasarım sistemi ve UI bileşenleri amaçlı kurulum ve uyarlama",
           "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS) için referans uygulama incelemesi"
         ]
       }
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-bericht-backend",
+      "dcc-bs-transcribo-frontend",
+      "dcc-bs-text-mate-frontend",
+      "jeap-admin-ch-jeap-initializer"
     ]
   },
   {
@@ -3867,8 +4168,9 @@
     "ai": {
       "summary": {
         "en": "Text Mate Backend is a powerful Python FastAPI service that provides advanced text analysis and transformation capabilities.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen işbirliği ve dokümantasyon odaklı backend servisi / API. Text Mate Backend is a powerful Python FastAPI service that provides advanced text analysis and transformation capabilities."
+        "tr": "Text Mate Backend is a powerful Python FastAPI service that provides advanced text analysis and transformation capabilities."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "collaboration",
         "backend",
@@ -3883,13 +4185,19 @@
           "Reference implementation from DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS)"
         ],
         "tr": [
-          "MIT-0 lisansı ile kuruma özel olarak kurup uyarlama",
+          "MIT-0 lisansı ile işbirliği ve dokümantasyon amaçlı kurulum ve uyarlama",
           "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS) için referans uygulama incelemesi"
         ]
       }
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-text-mate-frontend",
+      "dcc-bs-bericht-backend",
+      "dcc-bs-transcribo-backend",
+      "dcc-bs-bs-translator-backend"
     ]
   },
   {
@@ -3948,8 +4256,9 @@
     "ai": {
       "summary": {
         "en": "StackBlitz examples for Oblique features not covered in the main docs and a ready-to-use bug reproduction template",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. StackBlitz examples for Oblique features not covered in the main docs and a ready-to-use bug reproduction template"
+        "tr": "StackBlitz examples for Oblique features not covered in the main docs and a ready-to-use bug reproduction template"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "html",
@@ -3965,7 +4274,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "oblique-bit-oblique",
+      "jeap-admin-ch-jeap-initializer",
+      "jeap-admin-ch-jeap-renovate-presets",
+      "metadata-swiss-i14y"
+    ]
   },
   {
     "id": "swiss-termdat",
@@ -4026,8 +4341,9 @@
     "ai": {
       "summary": {
         "en": "Multilingual terminology database of the Federal Administration.",
-        "tr": "Bundeskanzlei tarafından geliştirilen kamu yazılımı odaklı web uygulaması. Multilingual terminology database of the Federal Administration."
+        "tr": "Multilingual terminology database of the Federal Administration."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "c#",
         "web",
@@ -4042,7 +4358,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-oss-catalog",
+      "swisstopo-swissgeol-lexic-cv-interface",
+      "swisstopo-swissgeol-assets-suite",
+      "blw-ofag-ufag-system-map"
+    ]
   },
   {
     "id": "swisstopo-swissgeol-boreholes-photo-processor",
@@ -4106,8 +4428,9 @@
     "ai": {
       "summary": {
         "en": "Pipeline to generate publication-ready composite images from borehole core and cuttings photos.",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen CBS ve haritalama odaklı backend servisi / API. Pipeline to generate publication-ready composite images from borehole core and cuttings photos."
+        "tr": "Pipeline to generate publication-ready composite images from borehole core and cuttings photos."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "document-management",
@@ -4131,6 +4454,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "swisstopo-swissgeol-boreholes-dataextraction",
+      "swisstopo-swissgeol-boreholes-suite",
+      "swisstopo-swissgeol-assets-dataextraction",
+      "swisstopo-swissgeol-ocr"
     ]
   },
   {
@@ -4196,8 +4525,9 @@
     "ai": {
       "summary": {
         "en": "End-to-end OCR pipeline (from raw scanned PDF to searchable PDF) based on the AWS Textract cloud service",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen CBS ve haritalama odaklı backend servisi / API. End-to-end OCR pipeline (from raw scanned PDF to searchable PDF) based on the AWS Textract cloud service"
+        "tr": "End-to-end OCR pipeline (from raw scanned PDF to searchable PDF) based on the AWS Textract cloud service"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "document-management",
@@ -4221,6 +4551,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "swisstopo-swissgeol-assets-dataextraction",
+      "swisstopo-swissgeol-assets-suite",
+      "swisstopo-swissgeol-boreholes-photo-processor",
+      "swisstopo-swissgeol-boreholes-dataextraction"
     ]
   },
   {
@@ -4284,8 +4620,9 @@
     "ai": {
       "summary": {
         "en": "Data transfer service for the secure and trustworthy sharing of data within the Swiss agriculture and food sector",
-        "tr": "Bundesamt für Landwirtschaft (BLW) tarafından geliştirilen application development odaklı web uygulaması. Data transfer service for the secure and trustworthy sharing of data within the Swiss agriculture and food sector"
+        "tr": "Data transfer service for the secure and trustworthy sharing of data within the Swiss agriculture and food sector"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "typescript",
@@ -4305,7 +4642,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "agridata-ch-backend",
+      "opendatazurich-ckan-frontend",
+      "agroscope-ch-srppp",
+      "opendata-swiss-ckanext-geocat"
+    ]
   },
   {
     "id": "agroscope-ch-triact",
@@ -4370,8 +4713,9 @@
     "ai": {
       "summary": {
         "en": "Software to analyze the lying behavior of cows from accelerometer data.",
-        "tr": "Agroscope tarafından geliştirilen veri analitiği ve görselleştirme odaklı kütüphane / paket. Software to analyze the lying behavior of cows from accelerometer data."
+        "tr": "Software to analyze the lying behavior of cows from accelerometer data."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "r",
@@ -4391,7 +4735,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "agridata-ch-frontend",
+      "agroscope-ch-srppp",
+      "agridata-ch-backend",
+      "kadas-albireo-kadas-albireo2"
+    ]
   },
   {
     "id": "blw-ofag-ufag-system-map",
@@ -4462,8 +4812,9 @@
     "ai": {
       "summary": {
         "en": "A graph visualization of IT systems, their data and organizations of the Swiss agri-food sector",
-        "tr": "Federal Office for Agriculture (FOAG) tarafından geliştirilen data visualization odaklı açık kaynak araç. A graph visualization of IT systems, their data and organizations of the Swiss agri-food sector"
+        "tr": "A graph visualization of IT systems, their data and organizations of the Swiss agri-food sector"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-visualization",
         "knowledge-management",
@@ -4485,7 +4836,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "blw-ofag-ufag-system-map-backend",
+      "visualize-admin-visualization-tool",
+      "swisstopo-swissgeol-assets-suite",
+      "swiss-fch-cube"
+    ]
   },
   {
     "id": "dcc-bs-bericht-backend",
@@ -4549,8 +4906,9 @@
     "ai": {
       "summary": {
         "en": "Bericht Generator Backend is a high-performance FastAPI-based API service that powers the comprehensive report generation system.",
-        "tr": "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt tarafından geliştirilen veri analitiği ve görselleştirme odaklı backend servisi / API. Bericht Generator Backend is a high-performance FastAPI-based API service that powers the comprehensive report generation system."
+        "tr": "Bericht Generator Backend is a high-performance FastAPI-based API service that powers the comprehensive report generation system."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "collaboration",
@@ -4565,13 +4923,19 @@
           "Reference implementation from DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS)"
         ],
         "tr": [
-          "MIT-0 lisansı ile kuruma özel olarak kurup uyarlama",
+          "MIT-0 lisansı ile veri analitiği ve görselleştirme amaçlı kurulum ve uyarlama",
           "DCC Data Competence Center - Statistisches Amt Kanton Basel-Stadt (DCC-BS) için referans uygulama incelemesi"
         ]
       }
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "dcc-bs-bericht-frontend",
+      "dcc-bs-transcribo-backend",
+      "dcc-bs-text-mate-backend",
+      "jeap-admin-ch-jeap-python-pipeline-lib"
     ]
   },
   {
@@ -4630,8 +4994,9 @@
     "ai": {
       "summary": {
         "en": "This project provides a collection of reusable Python modules designed to support and standardize CI/CD pipeline operations in the jEAP context",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. This project provides a collection of reusable Python modules designed to support and standardize CI/CD pipeline operations in the jEAP context"
+        "tr": "This project provides a collection of reusable Python modules designed to support and standardize CI/CD pipeline operations in the jEAP context"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "python",
@@ -4649,7 +5014,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-initializer",
+      "jeap-admin-ch-jeap-cli",
+      "jeap-admin-ch-jeap-agent-marketplace",
+      "jeap-admin-ch-jeap-doc-service"
+    ]
   },
   {
     "id": "machinelearningzh-alt-text-generator",
@@ -4725,8 +5096,9 @@
     "ai": {
       "summary": {
         "en": "Automagically generate German alt texts for web images using AI.",
-        "tr": "Zurich tarafından geliştirilen marketing odaklı açık kaynak araç. Automagically generate German alt texts for web images using AI."
+        "tr": "Automagically generate German alt texts for web images using AI."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "marketing",
         "website-builder",
@@ -4746,7 +5118,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-deep-research",
+      "machinelearningzh-zix-understandability-index",
+      "machinelearningzh-document-research-tool",
+      "swisstopo-swissgeol-assets-suite"
+    ]
   },
   {
     "id": "opendata-swiss-ckanext-dcatapchharvest",
@@ -4806,8 +5184,9 @@
     "ai": {
       "summary": {
         "en": "CKAN extension implementing DCAT-AP-CH harvesting for opendata.swiss",
-        "tr": "opendata-swiss tarafından geliştirilen veri toplama ve kataloglama odaklı eklenti. CKAN extension implementing DCAT-AP-CH harvesting for opendata.swiss"
+        "tr": "CKAN extension implementing DCAT-AP-CH harvesting for opendata.swiss"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "python",
@@ -4824,7 +5203,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendata-swiss-ckanext-geocat",
+      "opendata-swiss-ckanext-switzerland-ng",
+      "opendatazurich-ckanext-stadtzh-losdharvest",
+      "opendata-swiss-ckanext-ogdchcommands"
+    ]
   },
   {
     "id": "opendatazurich-ckan-frontend",
@@ -4886,8 +5271,9 @@
     "ai": {
       "summary": {
         "en": "Web-Application to display data from City of Zürich's CKAN instance (https://data.stadt-zuerich.ch/)",
-        "tr": "opendatazurich tarafından geliştirilen data visualization odaklı web uygulaması. Web-Application to display data from City of Zürich's CKAN instance (https://data.stadt-zuerich.ch/)"
+        "tr": "Web-Application to display data from City of Zürich's CKAN instance (https://data.stadt-zuerich.ch/)"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-visualization",
         "sveltekit",
@@ -4908,7 +5294,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendatazurich-ckanext-stadtzh-losdharvest",
+      "opendatazurich-ckanext-stadtzh-theme",
+      "opendata-swiss-ckanext-switzerland-ng",
+      "opendata-swiss-ckanext-switzerland-users"
+    ]
   },
   {
     "id": "opendatazurich-ckanext-stadtzh-harvest",
@@ -4966,8 +5358,9 @@
     "ai": {
       "summary": {
         "en": "CKAN extension implementing a harvester to import datasets from the City of Zurich's \"dropzones\" to its CKAN instance (https://data.stadt-zuerich.ch/)",
-        "tr": "Stadt Zürich tarafından geliştirilen veri toplama ve kataloglama odaklı eklenti. CKAN extension implementing a harvester to import datasets from the City of Zurich's \"dropzones\" to its CKAN instance (https://data.stadt-zuerich.ch/)"
+        "tr": "CKAN extension implementing a harvester to import datasets from the City of Zurich's \"dropzones\" to its CKAN instance (https://data.stadt-zuerich.ch/)"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "python",
@@ -4983,7 +5376,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendatazurich-ckanext-stadtzh-losdharvest",
+      "opendata-swiss-ckanext-dcatapchharvest",
+      "opendata-swiss-ckanext-geocat",
+      "opendata-swiss-ckanext-ogdchcommands"
+    ]
   },
   {
     "id": "sfoe-drill-frontend",
@@ -5043,8 +5442,9 @@
     "ai": {
       "summary": {
         "en": "Suitability for geothermal drilling in switzerland fontend application",
-        "tr": "Bundesamt für Energie (BFE) tarafından geliştirilen CBS ve haritalama odaklı web uygulaması. Suitability for geothermal drilling in switzerland fontend application"
+        "tr": "Suitability for geothermal drilling in switzerland fontend application"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "typescript",
@@ -5064,7 +5464,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "sfoe-drillapi",
+      "swisstopo-swissgeol-boreholes-suite",
+      "swisstopo-swissgeol-boreholes-dataextraction",
+      "swisstopo-swissgeol-viewer-suite"
+    ]
   },
   {
     "id": "swiss-doc-trustbroker-swiss",
@@ -5131,8 +5537,9 @@
     "ai": {
       "summary": {
         "en": "Documentation for trustbroker.swiss OIDC and SAML federator",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen identity management odaklı web uygulaması. Documentation for trustbroker.swiss OIDC and SAML federator"
+        "tr": "Documentation for trustbroker.swiss OIDC and SAML federator"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "identity-management",
         "html",
@@ -5153,7 +5560,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-trustbroker-swiss",
+      "swiss-gitops-trustbroker-swiss",
+      "swiyu-admin-ch-swiyu-verifier",
+      "swissgeo-web-portal"
+    ]
   },
   {
     "id": "agridata-ch-backend",
@@ -5216,8 +5629,9 @@
     "ai": {
       "summary": {
         "en": "Data transfer service for the secure and trustworthy sharing of data within the Swiss agriculture and food sector",
-        "tr": "Bundesamt für Landwirtschaft (BLW) tarafından geliştirilen application development odaklı backend servisi / API. Data transfer service for the secure and trustworthy sharing of data within the Swiss agriculture and food sector"
+        "tr": "Data transfer service for the secure and trustworthy sharing of data within the Swiss agriculture and food sector"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -5237,7 +5651,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "agridata-ch-frontend",
+      "opendatazurich-ckan-frontend",
+      "opendata-swiss-ckanext-geocat",
+      "agroscope-ch-srppp"
+    ]
   },
   {
     "id": "agroscope-ch-openfoodtox",
@@ -5298,8 +5718,9 @@
     "ai": {
       "summary": {
         "en": "Convenient access to some data from OpenFoodTox, the chemical hazards database of the European Food Safety Authority (EFSA).",
-        "tr": "Agroscope tarafından geliştirilen veri analitiği ve görselleştirme odaklı eklenti. Convenient access to some data from OpenFoodTox, the chemical hazards database of the European Food Safety Authority (EFSA)."
+        "tr": "Convenient access to some data from OpenFoodTox, the chemical hazards database of the European Food Safety Authority (EFSA)."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "r",
@@ -5312,12 +5733,18 @@
           "Reference implementation from Agroscope (agroscope-ch)"
         ],
         "tr": [
-          "GPL-3.0-or-later lisansı ile kuruma özel olarak kurup uyarlama",
+          "GPL-3.0-or-later lisansı ile veri analitiği ve görselleştirme amaçlı kurulum ve uyarlama",
           "Agroscope (agroscope-ch) için referans uygulama incelemesi"
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "agroscope-ch-srppp",
+      "agroscope-ch-srppphist",
+      "agroscope-ch-sour-rot",
+      "metadata-swiss-i14y"
+    ]
   },
   {
     "id": "agroscope-ch-plasmopy",
@@ -5388,8 +5815,9 @@
     "ai": {
       "summary": {
         "en": "Plasmopara viticola (downy mildew) infection risk prediction model for grapevine.",
-        "tr": "Agroscope tarafından geliştirilen kamu yazılımı odaklı masaüstü uygulaması. Plasmopara viticola (downy mildew) infection risk prediction model for grapevine."
+        "tr": "Plasmopara viticola (downy mildew) infection risk prediction model for grapevine."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "agriculture",
         "epidemiology",
@@ -5411,7 +5839,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "agroscope-ch-sour-rot",
+      "agroscope-ch-srppphist",
+      "agroscope-ch-openfoodtox",
+      "geoadmin-service-stac"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-cli",
@@ -5469,8 +5903,9 @@
     "ai": {
       "summary": {
         "en": "A CLI for managing apps based on jEAP (migrations, initializers, etc.)",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. A CLI for managing apps based on jEAP (migrations, initializers, etc.)"
+        "tr": "A CLI for managing apps based on jEAP (migrations, initializers, etc.)"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -5489,7 +5924,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-agent-marketplace",
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-initializer",
+      "jeap-admin-ch-jeap-deploymentlog-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-crypto",
@@ -5547,8 +5988,9 @@
     "ai": {
       "summary": {
         "en": "jEAP library that provides client-side encryption functionality for data at-rest",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. jEAP library that provides client-side encryption functionality for data at-rest"
+        "tr": "jEAP library that provides client-side encryption functionality for data at-rest"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -5569,7 +6011,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-jwe-client",
+      "jeap-admin-ch-jeap-process-archive-reader",
+      "jeap-admin-ch-jeap-spring-boot-tls-starter",
+      "jeap-admin-ch-jeap-server-sent-events"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-doc-service",
@@ -5628,8 +6076,9 @@
     "ai": {
       "summary": {
         "en": "Receives, stores, generates and serves the documentation of systems, components and libraries.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Receives, stores, generates and serves the documentation of systems, components and libraries."
+        "tr": "Receives, stores, generates and serves the documentation of systems, components and libraries."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -5649,7 +6098,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-archrepo-service",
+      "jeap-admin-ch-jeap-deploymentlog-service",
+      "jeap-admin-ch-jeap-process-archive-service",
+      "jeap-admin-ch-jeap-open-api-publisher-starter"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-error-handling",
@@ -5708,8 +6163,9 @@
     "ai": {
       "summary": {
         "en": "Service template to support error handling patterns for errors, i.e.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template to support error handling patterns for errors, i.e."
+        "tr": "Service template to support error handling patterns for errors, i.e."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -5729,7 +6185,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-modulith-error-handling-starter",
+      "jeap-admin-ch-jeap-messaging-outbox",
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-message-contract-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-governance-service",
@@ -5787,8 +6249,9 @@
     "ai": {
       "summary": {
         "en": "Service template to provide a quick overview of system and service compliance with defined policies.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template to provide a quick overview of system and service compliance with defined policies."
+        "tr": "Service template to provide a quick overview of system and service compliance with defined policies."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -5808,7 +6271,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-message-contract-service",
+      "jeap-admin-ch-jeap-error-handling",
+      "jeap-admin-ch-jeap-reaction-observer",
+      "jeap-admin-ch-jeap-process-archive-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-internal-spring-boot-parent",
@@ -5864,8 +6333,9 @@
     "ai": {
       "summary": {
         "en": "Dependency management for Spring Boot libraries and applications, used by all jEAP projects.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Dependency management for Spring Boot libraries and applications, used by all jEAP projects."
+        "tr": "Dependency management for Spring Boot libraries and applications, used by all jEAP projects."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "shell",
@@ -5881,7 +6351,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-spring-boot-config-aws-starter",
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-renovate-presets"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-license-template",
@@ -5937,8 +6413,9 @@
     "ai": {
       "summary": {
         "en": "Third-party license list file template for the Maven License Plugin",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Third-party license list file template for the Maven License Plugin"
+        "tr": "Third-party license list file template for the Maven License Plugin"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "freemarker",
@@ -5954,7 +6431,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-central-publishing-maven-plugin",
+      "jeap-admin-ch-jeap-truststore-maven-plugin",
+      "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin",
+      "jeap-admin-ch-jeap-renovate-presets"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-message-type-registry",
@@ -6010,8 +6493,9 @@
     "ai": {
       "summary": {
         "en": "Message type registry containing jEAP message types produced or consumed by jEAP services / libraries.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Message type registry containing jEAP message types produced or consumed by jEAP services / libraries."
+        "tr": "Message type registry containing jEAP message types produced or consumed by jEAP services / libraries."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "library",
@@ -6027,7 +6511,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-test-message-type-registry",
+      "jme-admin-ch-jme-message-type-registry",
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-message-contract-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-messaging",
@@ -6091,8 +6581,9 @@
     "ai": {
       "summary": {
         "en": "jEAP Messaging is a library to handle messaging using kafka with well-defined message types.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. jEAP Messaging is a library to handle messaging using kafka with well-defined message types."
+        "tr": "jEAP Messaging is a library to handle messaging using kafka with well-defined message types."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -6114,7 +6605,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-message-contract-service",
+      "jeap-admin-ch-jeap-messaging-outbox",
+      "jeap-admin-ch-jeap-messaging-sequential-inbox",
+      "jeap-admin-ch-jeap-message-type-registry"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-spring-boot-parent",
@@ -6172,8 +6669,9 @@
     "ai": {
       "summary": {
         "en": "A parent project for jEAP, based on Spring Boot and Spring Cloud",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. A parent project for jEAP, based on Spring Boot and Spring Cloud"
+        "tr": "A parent project for jEAP, based on Spring Boot and Spring Cloud"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "shell",
@@ -6193,7 +6691,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-internal-spring-boot-parent",
+      "jeap-admin-ch-jeap-renovate-presets",
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-spring-boot-config-aws-starter"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-test-message-type-registry",
@@ -6249,8 +6753,9 @@
     "ai": {
       "summary": {
         "en": "jEAP message type definitions used by integration tests in jeap-messaging - not for productive use",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. jEAP message type definitions used by integration tests in jeap-messaging - not for productive use"
+        "tr": "jEAP message type definitions used by integration tests in jeap-messaging - not for productive use"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "library",
@@ -6266,7 +6771,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-message-type-registry",
+      "jeap-admin-ch-jeap-message-contract-service",
+      "jme-admin-ch-jme-message-type-registry",
+      "jeap-admin-ch-jeap-messaging"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-truststore-maven-plugin",
@@ -6324,8 +6835,9 @@
     "ai": {
       "summary": {
         "en": "Maven plugin to assemble truststores from X509 certificates stored in a Git repository",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Maven plugin to assemble truststores from X509 certificates stored in a Git repository"
+        "tr": "Maven plugin to assemble truststores from X509 certificates stored in a Git repository"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -6345,7 +6857,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-central-publishing-maven-plugin",
+      "jeap-admin-ch-jeap-license-template",
+      "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin",
+      "jeap-admin-ch-jeap-spring-boot-tls-starter"
+    ]
   },
   {
     "id": "opendata-swiss-ckanext-geocat",
@@ -6405,8 +6923,9 @@
     "ai": {
       "summary": {
         "en": "CKAN extension implementing harvesting from geocat.ch for opendata.swiss",
-        "tr": "opendata-swiss tarafından geliştirilen veri toplama ve kataloglama odaklı eklenti. CKAN extension implementing harvesting from geocat.ch for opendata.swiss"
+        "tr": "CKAN extension implementing harvesting from geocat.ch for opendata.swiss"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "python",
@@ -6423,7 +6942,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendata-swiss-ckanext-dcatapchharvest",
+      "opendatazurich-ckanext-stadtzh-losdharvest",
+      "opendata-swiss-ckanext-switzerland-ng",
+      "opendatazurich-ckanext-stadtzh-harvest"
+    ]
   },
   {
     "id": "opendata-swiss-ckanext-ogdchcommands",
@@ -6490,8 +7015,9 @@
     "ai": {
       "summary": {
         "en": "Extension implementing various tools for maintaining a CKAN-instance.",
-        "tr": "opendata-swiss tarafından geliştirilen veri toplama ve kataloglama odaklı eklenti. Extension implementing various tools for maintaining a CKAN-instance."
+        "tr": "Extension implementing various tools for maintaining a CKAN-instance."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "python",
@@ -6511,7 +7037,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendata-swiss-ckanext-dcatapchharvest",
+      "opendatazurich-ckanext-stadtzh-losdharvest",
+      "opendatazurich-ckanext-stadtzh-harvest",
+      "opendata-swiss-ckanext-switzerland-ng"
+    ]
   },
   {
     "id": "opendatazurich-ckanext-stadtzh-losdharvest",
@@ -6569,8 +7101,9 @@
     "ai": {
       "summary": {
         "en": "CKAN extension implementing a harvester to import datasets from the City of Zürich's LOSD portal to its CKAN instance (https://data.stadt-zuerich.ch/)",
-        "tr": "opendatazurich tarafından geliştirilen veri toplama ve kataloglama odaklı eklenti. CKAN extension implementing a harvester to import datasets from the City of Zürich's LOSD portal to its CKAN instance (https://data.stadt-zuerich.ch/)"
+        "tr": "CKAN extension implementing a harvester to import datasets from the City of Zürich's LOSD portal to its CKAN instance (https://data.stadt-zuerich.ch/)"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-collection",
         "python",
@@ -6586,7 +7119,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendatazurich-ckanext-stadtzh-harvest",
+      "opendata-swiss-ckanext-dcatapchharvest",
+      "opendata-swiss-ckanext-geocat",
+      "opendata-swiss-ckanext-ogdchcommands"
+    ]
   },
   {
     "id": "sfoe-drillapi",
@@ -6645,8 +7184,9 @@
     "ai": {
       "summary": {
         "en": "Suitability for geothermal drilling in switzerland REST API querying cantonal geoservices",
-        "tr": "Bundesamt für Energie (BFE) tarafından geliştirilen CBS ve haritalama odaklı backend servisi / API. Suitability for geothermal drilling in switzerland REST API querying cantonal geoservices"
+        "tr": "Suitability for geothermal drilling in switzerland REST API querying cantonal geoservices"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "python",
@@ -6663,7 +7203,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "sfoe-drill-frontend",
+      "swisstopo-swissgeol-boreholes-dataextraction",
+      "swisstopo-swissgeol-boreholes-suite",
+      "geoadmin-service-stac"
+    ]
   },
   {
     "id": "swiss-extra-parliamentary-bodies-management",
@@ -6732,8 +7278,9 @@
     "ai": {
       "summary": {
         "en": "Application for storing extra-parliamentary bodies and their members.",
-        "tr": "Bundeskanzlei tarafından geliştirilen kamu yazılımı odaklı web uygulaması. Application for storing extra-parliamentary bodies and their members."
+        "tr": "Application for storing extra-parliamentary bodies and their members."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "regulations-and-directives",
         "dotnet",
@@ -6755,7 +7302,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "metadata-swiss-i14y",
+      "swiss-fch-cube",
+      "swiss-fch-libraries",
+      "swiss-opensource-guidelines"
+    ]
   },
   {
     "id": "swiss-gitops-trustbroker-swiss",
@@ -6822,8 +7375,9 @@
     "ai": {
       "summary": {
         "en": "GitOps demo for trustbroker.swiss OIDC and SAML federator",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen identity management odaklı web uygulaması. GitOps demo for trustbroker.swiss OIDC and SAML federator"
+        "tr": "GitOps demo for trustbroker.swiss OIDC and SAML federator"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "identity-management",
         "groovy",
@@ -6844,7 +7398,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-doc-trustbroker-swiss",
+      "swiss-trustbroker-swiss",
+      "swiyu-admin-ch-swiyu-verifier",
+      "swissgeo-web-portal"
+    ]
   },
   {
     "id": "agroscope-ch-sour-rot",
@@ -6903,8 +7463,9 @@
     "ai": {
       "summary": {
         "en": "Codes associated to the paper \"Revisiting sour rot of grapevine through disease-associated microbiomes: a tripartite co-infection?\"",
-        "tr": "Agroscope tarafından geliştirilen güvenlik ve kimlik doğrulama odaklı açık kaynak araç. Codes associated to the paper \"Revisiting sour rot of grapevine through disease-associated microbiomes: a tripartite co-infection?\""
+        "tr": "Codes associated to the paper \"Revisiting sour rot of grapevine through disease-associated microbiomes: a tripartite co-infection?\""
       },
+      "summaryFallbackTr": true,
       "tags": [
         "security",
         "data-collection",
@@ -6922,6 +7483,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "agroscope-ch-openfoodtox",
+      "agroscope-ch-srppphist",
+      "agroscope-ch-srppp",
+      "agroscope-ch-plasmopy"
     ]
   },
   {
@@ -6989,8 +7556,9 @@
     "ai": {
       "summary": {
         "en": "srppp is an R package designed to read XML dumps of the Swiss Register of Plant Protection Products",
-        "tr": "Agroscope tarafından geliştirilen veri analitiği ve görselleştirme odaklı eklenti. srppp is an R package designed to read XML dumps of the Swiss Register of Plant Protection Products"
+        "tr": "srppp is an R package designed to read XML dumps of the Swiss Register of Plant Protection Products"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "r",
@@ -7011,7 +7579,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "agroscope-ch-srppphist",
+      "agroscope-ch-openfoodtox",
+      "agridata-ch-frontend",
+      "agridata-ch-backend"
+    ]
   },
   {
     "id": "agroscope-ch-srppphist",
@@ -7076,8 +7650,9 @@
     "ai": {
       "summary": {
         "en": "srppphist is an R package containing historical data from the Swiss Register of Plant Protection Products",
-        "tr": "Agroscope tarafından geliştirilen veri analitiği ve görselleştirme odaklı eklenti. srppphist is an R package containing historical data from the Swiss Register of Plant Protection Products"
+        "tr": "srppphist is an R package containing historical data from the Swiss Register of Plant Protection Products"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-analytics",
         "r",
@@ -7094,7 +7669,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "agroscope-ch-srppp",
+      "agroscope-ch-openfoodtox",
+      "agridata-ch-frontend",
+      "agroscope-ch-sour-rot"
+    ]
   },
   {
     "id": "blw-ofag-ufag-system-map-backend",
@@ -7160,8 +7741,9 @@
     "ai": {
       "summary": {
         "en": "A graph visualization of IT systems, their data and organizations of the Swiss agri-food sector",
-        "tr": "Federal Office for Agriculture (FOAG) tarafından geliştirilen data visualization odaklı açık kaynak araç. A graph visualization of IT systems, their data and organizations of the Swiss agri-food sector"
+        "tr": "A graph visualization of IT systems, their data and organizations of the Swiss agri-food sector"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "data-visualization",
         "knowledge-management",
@@ -7181,7 +7763,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "blw-ofag-ufag-system-map",
+      "visualize-admin-visualization-tool",
+      "swisstopo-swissgeol-assets-suite",
+      "swiss-fch-cube"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-agent-marketplace",
@@ -7239,8 +7827,9 @@
     "ai": {
       "summary": {
         "en": "A plugin marketplace that helps developers build and maintain jEAP applications from their AI coding agent",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. A plugin marketplace that helps developers build and maintain jEAP applications from their AI coding agent"
+        "tr": "A plugin marketplace that helps developers build and maintain jEAP applications from their AI coding agent"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "python",
@@ -7261,7 +7850,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-cli",
+      "jeap-admin-ch-jeap-mcp-service",
+      "jeap-admin-ch-jeap-bptestagent-api",
+      "jeap-admin-ch-jeap-governance-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-archrepo-service",
@@ -7319,8 +7914,9 @@
     "ai": {
       "summary": {
         "en": "Library that provides a centralized architecture inventory through REST APIs for use by the jEAP Doc Service.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Library that provides a centralized architecture inventory through REST APIs for use by the jEAP Doc Service."
+        "tr": "Library that provides a centralized architecture inventory through REST APIs for use by the jEAP Doc Service."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7341,7 +7937,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-open-api-publisher-starter",
+      "jeap-admin-ch-jeap-doc-service",
+      "jeap-admin-ch-jeap-process-archive-service",
+      "jeap-admin-ch-jeap-reaction-observer"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-bptest-orchestrator",
@@ -7399,8 +8001,9 @@
     "ai": {
       "summary": {
         "en": "The jEAP BusinessProcessTest Orchestrator is a component for orchestrating business process tests.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. The jEAP BusinessProcessTest Orchestrator is a component for orchestrating business process tests."
+        "tr": "The jEAP BusinessProcessTest Orchestrator is a component for orchestrating business process tests."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7420,7 +8023,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-bptestagent-api",
+      "jme-admin-ch-jme-process-context-example",
+      "jeap-admin-ch-jeap-message-contract-service",
+      "jeap-admin-ch-jeap-test-message-type-registry"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-bptestagent-api",
@@ -7476,8 +8085,9 @@
     "ai": {
       "summary": {
         "en": "This library provides an interface for implementing a REST interface in a TestAgent towards the jEAP test orchestrator.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. This library provides an interface for implementing a REST interface in a TestAgent towards the jEAP test orchestrator."
+        "tr": "This library provides an interface for implementing a REST interface in a TestAgent towards the jEAP test orchestrator."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7494,7 +8104,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-bptest-orchestrator",
+      "jeap-admin-ch-jeap-oauth-mock-server",
+      "jeap-admin-ch-jeap-agent-marketplace",
+      "jeap-admin-ch-jeap-mcp-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-central-publishing-maven-plugin",
@@ -7553,8 +8169,9 @@
     "ai": {
       "summary": {
         "en": "Maven plugin publishing jEAP's open-source artifacts to Maven Central, forked from Sonatype's central-publishing-maven-plugin",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Maven plugin publishing jEAP's open-source artifacts to Maven Central, forked from Sonatype's central-publishing-maven-plugin"
+        "tr": "Maven plugin publishing jEAP's open-source artifacts to Maven Central, forked from Sonatype's central-publishing-maven-plugin"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7574,7 +8191,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-truststore-maven-plugin",
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-open-api-publisher-starter",
+      "jeap-admin-ch-jeap-license-template"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-deploymentlog-service",
@@ -7632,8 +8255,9 @@
     "ai": {
       "summary": {
         "en": "Service template to trace the deployments of microservice on stages.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template to trace the deployments of microservice on stages."
+        "tr": "Service template to trace the deployments of microservice on stages."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7654,7 +8278,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jme-admin-ch-jme-monitor-example",
+      "jeap-admin-ch-jeap-doc-service",
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-process-archive-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-initializer",
@@ -7712,8 +8342,9 @@
     "ai": {
       "summary": {
         "en": "A library for generating a ready-to-use project skeleton from self-contained Git-hosted templates.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. A library for generating a ready-to-use project skeleton from self-contained Git-hosted templates."
+        "tr": "A library for generating a ready-to-use project skeleton from self-contained Git-hosted templates."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7733,7 +8364,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-renovate-presets",
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-cli",
+      "jeap-admin-ch-jeap-python-pipeline-lib"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-jwe-client",
@@ -7795,8 +8432,9 @@
     "ai": {
       "summary": {
         "en": "Angular library for transparent JWE request and response protection with jEAP backends.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Angular library for transparent JWE request and response protection with jEAP backends."
+        "tr": "Angular library for transparent JWE request and response protection with jEAP backends."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "typescript",
@@ -7817,7 +8455,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-crypto",
+      "jeap-admin-ch-jeap-server-sent-events",
+      "jeap-admin-ch-jeap-process-archive-reader",
+      "jeap-admin-ch-jeap-oauth-mock-server"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-mcp-service",
@@ -7874,8 +8518,9 @@
     "ai": {
       "summary": {
         "en": "A Spring Boot/jEAP service that exposes an MCP server for agentic development of jEAP applications",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. A Spring Boot/jEAP service that exposes an MCP server for agentic development of jEAP applications"
+        "tr": "A Spring Boot/jEAP service that exposes an MCP server for agentic development of jEAP applications"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7893,7 +8538,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-agent-marketplace",
+      "jeap-admin-ch-jeap-archrepo-service",
+      "jeap-admin-ch-jeap-messaging"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-message-contract-service",
@@ -7951,8 +8602,9 @@
     "ai": {
       "summary": {
         "en": "Service template to manage messaging contracts used in compatibility checks upon deployment of a service, similar to consumer-driven contract testing.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template to manage messaging contracts used in compatibility checks upon deployment of a service, similar to consumer-driven contract testing."
+        "tr": "Service template to manage messaging contracts used in compatibility checks upon deployment of a service, similar to consumer-driven contract testing."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -7972,7 +8624,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-test-message-type-registry",
+      "jeap-admin-ch-jeap-message-exchange-service",
+      "jeap-admin-ch-jeap-error-handling"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-message-exchange-service",
@@ -8032,8 +8690,9 @@
     "ai": {
       "summary": {
         "en": "Service template for exchanging incoming and outgoing messages with external parties, using an HTTP-based messagebox API.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template for exchanging incoming and outgoing messages with external parties, using an HTTP-based messagebox API."
+        "tr": "Service template for exchanging incoming and outgoing messages with external parties, using an HTTP-based messagebox API."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8054,7 +8713,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-messaging-outbox",
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-message-contract-service",
+      "jeap-admin-ch-jeap-messaging-sequential-inbox"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-messaging-outbox",
@@ -8111,8 +8776,9 @@
     "ai": {
       "summary": {
         "en": "This library is an implementation of the Transactional outbox pattern",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. This library is an implementation of the Transactional outbox pattern"
+        "tr": "This library is an implementation of the Transactional outbox pattern"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8130,7 +8796,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-message-exchange-service",
+      "jeap-admin-ch-jeap-messaging-sequential-inbox",
+      "jeap-admin-ch-jeap-error-handling"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-messaging-sequential-inbox",
@@ -8187,8 +8859,9 @@
     "ai": {
       "summary": {
         "en": "This library lets microservices control message processing order, even when it differs from the order messages are received.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. This library lets microservices control message processing order, even when it differs from the order messages are received."
+        "tr": "This library lets microservices control message processing order, even when it differs from the order messages are received."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8206,7 +8879,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-messaging-outbox",
+      "jeap-admin-ch-jeap-message-exchange-service",
+      "jeap-admin-ch-jeap-process-context-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-oauth-mock-server",
@@ -8262,8 +8941,9 @@
     "ai": {
       "summary": {
         "en": "Service which provides a configurable OAuth2/OpenID-Connect server for local development and testing.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service which provides a configurable OAuth2/OpenID-Connect server for local development and testing."
+        "tr": "Service which provides a configurable OAuth2/OpenID-Connect server for local development and testing."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8279,7 +8959,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-open-api-publisher-starter",
+      "jeap-admin-ch-jeap-bptestagent-api",
+      "jme-admin-ch-jme-server-sent-events-example",
+      "jme-admin-ch-jme-process-context-example"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-open-api-publisher-starter",
@@ -8336,8 +9022,9 @@
     "ai": {
       "summary": {
         "en": "Publishes a jEAP application's OpenAPI specification to the jEAP Architecture Repository Service at startup.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Publishes a jEAP application's OpenAPI specification to the jEAP Architecture Repository Service at startup."
+        "tr": "Publishes a jEAP application's OpenAPI specification to the jEAP Architecture Repository Service at startup."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8356,7 +9043,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-archrepo-service",
+      "jeap-admin-ch-jeap-oauth-mock-server",
+      "jeap-admin-ch-jeap-central-publishing-maven-plugin",
+      "jeap-admin-ch-jeap-doc-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-opensearch-client-starter",
@@ -8415,8 +9108,9 @@
     "ai": {
       "summary": {
         "en": "Spring Boot starter for type-safe, authorization-aware OpenSearch read access in jEAP applications",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Spring Boot starter for type-safe, authorization-aware OpenSearch read access in jEAP applications"
+        "tr": "Spring Boot starter for type-safe, authorization-aware OpenSearch read access in jEAP applications"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8438,7 +9132,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-opensearch-index-type",
+      "jme-admin-ch-jme-opensearch-example",
+      "jeap-admin-ch-jeap-opensearch-index-writer-service",
+      "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-opensearch-index-type",
@@ -8497,8 +9197,9 @@
     "ai": {
       "summary": {
         "en": "Core domain model defining IndexType and SearchItem contracts for jEAP OpenSearch infrastructure",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Core domain model defining IndexType and SearchItem contracts for jEAP OpenSearch infrastructure"
+        "tr": "Core domain model defining IndexType and SearchItem contracts for jEAP OpenSearch infrastructure"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8518,7 +9219,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin",
+      "jeap-admin-ch-jeap-opensearch-index-writer-service",
+      "jme-admin-ch-jme-index-type-registry",
+      "jme-admin-ch-jme-opensearch-example"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin",
@@ -8577,8 +9284,9 @@
     "ai": {
       "summary": {
         "en": "Maven plugin for managing an OpenSearch index type registry with validation and code generation",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Maven plugin for managing an OpenSearch index type registry with validation and code generation"
+        "tr": "Maven plugin for managing an OpenSearch index type registry with validation and code generation"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8599,7 +9307,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-opensearch-index-type",
+      "jme-admin-ch-jme-opensearch-example",
+      "jeap-admin-ch-jeap-opensearch-index-writer-service",
+      "jme-admin-ch-jme-index-type-registry"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-opensearch-index-writer-service",
@@ -8663,8 +9377,9 @@
     "ai": {
       "summary": {
         "en": "Service template to provide event-driven indexing of search items into OpenSearch based on a declarative message and operation configuration.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template to provide event-driven indexing of search items into OpenSearch based on a declarative message and operation configuration."
+        "tr": "Service template to provide event-driven indexing of search items into OpenSearch based on a declarative message and operation configuration."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8684,7 +9399,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-opensearch-index-type",
+      "jme-admin-ch-jme-opensearch-example",
+      "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin",
+      "jeap-admin-ch-jeap-opensearch-client-starter"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-process-archive-reader",
@@ -8742,8 +9463,9 @@
     "ai": {
       "summary": {
         "en": "A library for retrieving and deserializing objects from a jEAP process archive bucket on S3",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. A library for retrieving and deserializing objects from a jEAP process archive bucket on S3"
+        "tr": "A library for retrieving and deserializing objects from a jEAP process archive bucket on S3"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8764,7 +9486,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-process-archive-service",
+      "jeap-admin-ch-jeap-crypto",
+      "jme-admin-ch-jme-opensearch-example",
+      "jeap-admin-ch-jeap-doc-service"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-process-archive-service",
@@ -8821,8 +9549,9 @@
     "ai": {
       "summary": {
         "en": "Service template to archive process artifacts for audit or business needs.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template to archive process artifacts for audit or business needs."
+        "tr": "Service template to archive process artifacts for audit or business needs."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8841,7 +9570,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-process-context-service",
+      "jeap-admin-ch-jeap-process-archive-reader",
+      "jeap-admin-ch-jeap-archrepo-service",
+      "jme-admin-ch-jme-process-context-example"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-process-context-service",
@@ -8900,8 +9635,9 @@
     "ai": {
       "summary": {
         "en": "Service template library for observing distributed business processes in event-driven architectures without central orchestration.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Service template library for observing distributed business processes in event-driven architectures without central orchestration."
+        "tr": "Service template library for observing distributed business processes in event-driven architectures without central orchestration."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -8921,7 +9657,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jme-admin-ch-jme-process-context-example",
+      "jeap-admin-ch-jeap-process-archive-service",
+      "jeap-admin-ch-jeap-reaction-observer",
+      "jeap-admin-ch-jeap-messaging-sequential-inbox"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-reaction-observer",
@@ -8980,8 +9722,9 @@
     "ai": {
       "summary": {
         "en": "A jEAP library for tracking how microservices react to messages, enabling automated runtime behaviour analysis and documentation",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. A jEAP library for tracking how microservices react to messages, enabling automated runtime behaviour analysis and documentation"
+        "tr": "A jEAP library for tracking how microservices react to messages, enabling automated runtime behaviour analysis and documentation"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9001,7 +9744,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-process-context-service",
+      "jme-admin-ch-jme-monitor-example",
+      "jeap-admin-ch-jeap-server-sent-events"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-renovate-presets",
@@ -9063,8 +9812,9 @@
     "ai": {
       "summary": {
         "en": "Renovate presets for jEAP based projects.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Renovate presets for jEAP based projects."
+        "tr": "Renovate presets for jEAP based projects."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "javascript",
@@ -9084,7 +9834,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-initializer",
+      "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin",
+      "jeap-admin-ch-jeap-internal-spring-boot-parent"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-server-sent-events",
@@ -9144,8 +9900,9 @@
     "ai": {
       "summary": {
         "en": "This library provides a way to send real-time events from the server to the client using Server-Sent Events (SSE).",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. This library provides a way to send real-time events from the server to the client using Server-Sent Events (SSE)."
+        "tr": "This library provides a way to send real-time events from the server to the client using Server-Sent Events (SSE)."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9167,7 +9924,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jme-admin-ch-jme-server-sent-events-example",
+      "jeap-admin-ch-jeap-messaging-outbox",
+      "jeap-admin-ch-jeap-messaging",
+      "jeap-admin-ch-jeap-reaction-observer"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-spring-boot-config-aws-starter",
@@ -9224,8 +9987,9 @@
     "ai": {
       "summary": {
         "en": "jEAP Spring Boot Config AWS Starter integrates Spring Boot applications with AWS AppConfig and AWS Secrets Manager.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. jEAP Spring Boot Config AWS Starter integrates Spring Boot applications with AWS AppConfig and AWS Secrets Manager."
+        "tr": "jEAP Spring Boot Config AWS Starter integrates Spring Boot applications with AWS AppConfig and AWS Secrets Manager."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9243,7 +10007,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-internal-spring-boot-parent",
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-spring-boot-tls-starter"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-spring-boot-db-rhos-starter",
@@ -9300,8 +10070,9 @@
     "ai": {
       "summary": {
         "en": "PostgreSQL-focused jEAP Spring Boot starters for Flyway database migrations and resilience against BCP/RHOS failovers.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. PostgreSQL-focused jEAP Spring Boot starters for Flyway database migrations and resilience against BCP/RHOS failovers."
+        "tr": "PostgreSQL-focused jEAP Spring Boot starters for Flyway database migrations and resilience against BCP/RHOS failovers."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9319,7 +10090,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-spring-boot-parent",
+      "jeap-admin-ch-jeap-spring-boot-config-aws-starter",
+      "jeap-admin-ch-jeap-internal-spring-boot-parent"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-spring-boot-tls-starter",
@@ -9376,8 +10153,9 @@
     "ai": {
       "summary": {
         "en": "This library enables TLS on the Spring Boot web server and optionally generates a certificate at startup.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. This library enables TLS on the Spring Boot web server and optionally generates a certificate at startup."
+        "tr": "This library enables TLS on the Spring Boot web server and optionally generates a certificate at startup."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9395,7 +10173,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-spring-boot-config-aws-starter",
+      "jeap-admin-ch-jeap-crypto",
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-internal-spring-boot-parent"
+    ]
   },
   {
     "id": "jeap-admin-ch-jeap-spring-modulith-error-handling-starter",
@@ -9452,8 +10236,9 @@
     "ai": {
       "summary": {
         "en": "A Spring Boot starter for handling failed Spring Modulith event publications.",
-        "tr": "jeap-admin-ch tarafından geliştirilen application development odaklı kütüphane / paket. A Spring Boot starter for handling failed Spring Modulith event publications."
+        "tr": "A Spring Boot starter for handling failed Spring Modulith event publications."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9473,7 +10258,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-error-handling",
+      "jeap-admin-ch-jeap-messaging-outbox",
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-central-publishing-maven-plugin"
+    ]
   },
   {
     "id": "jme-admin-ch-jme-cdct-segregated-consumer-example",
@@ -9531,8 +10322,9 @@
     "ai": {
       "summary": {
         "en": "jEAP microservice example demonstrating consumer-driven contract testing with Pacts in a consumer (two API of same provider).",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı web uygulaması. jEAP microservice example demonstrating consumer-driven contract testing with Pacts in a consumer (two API of same provider)."
+        "tr": "jEAP microservice example demonstrating consumer-driven contract testing with Pacts in a consumer (two API of same provider)."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9553,7 +10345,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-message-contract-service",
+      "jeap-admin-ch-jeap-bptestagent-api",
+      "jeap-admin-ch-jeap-oauth-mock-server",
+      "jeap-admin-ch-jeap-messaging"
+    ]
   },
   {
     "id": "jme-admin-ch-jme-index-type-registry",
@@ -9609,8 +10407,9 @@
     "ai": {
       "summary": {
         "en": "Index type registry containing JME OpenSearch index types produced or consumed by JME services.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Index type registry containing JME OpenSearch index types produced or consumed by JME services."
+        "tr": "Index type registry containing JME OpenSearch index types produced or consumed by JME services."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "library",
@@ -9626,7 +10425,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-opensearch-index-type",
+      "jme-admin-ch-jme-opensearch-example",
+      "jeap-admin-ch-jeap-opensearch-index-type-registry-maven-plugin",
+      "jme-admin-ch-jme-message-type-registry"
+    ]
   },
   {
     "id": "jme-admin-ch-jme-message-type-registry",
@@ -9682,8 +10487,9 @@
     "ai": {
       "summary": {
         "en": "Message type registry containing JME message types produced or consumed by JME services.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı kütüphane / paket. Message type registry containing JME message types produced or consumed by JME services."
+        "tr": "Message type registry containing JME message types produced or consumed by JME services."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "library",
@@ -9699,7 +10505,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-message-type-registry",
+      "jeap-admin-ch-jeap-test-message-type-registry",
+      "jme-admin-ch-jme-index-type-registry",
+      "jeap-admin-ch-jeap-messaging"
+    ]
   },
   {
     "id": "jme-admin-ch-jme-monitor-example",
@@ -9758,8 +10570,9 @@
     "ai": {
       "summary": {
         "en": "Example project demonstrating logging, distributed tracing and Prometheus metrics for jEAP microservices.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı backend servisi / API. Example project demonstrating logging, distributed tracing and Prometheus metrics for jEAP microservices."
+        "tr": "Example project demonstrating logging, distributed tracing and Prometheus metrics for jEAP microservices."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9779,7 +10592,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-deploymentlog-service",
+      "jeap-admin-ch-jeap-reaction-observer",
+      "jeap-admin-ch-jeap-spring-boot-starters",
+      "jeap-admin-ch-jeap-process-context-service"
+    ]
   },
   {
     "id": "jme-admin-ch-jme-opensearch-example",
@@ -9838,8 +10657,9 @@
     "ai": {
       "summary": {
         "en": "Example of event-driven indexing and authorization-aware OpenSearch queries with jEAP.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı backend servisi / API. Example of event-driven indexing and authorization-aware OpenSearch queries with jEAP."
+        "tr": "Example of event-driven indexing and authorization-aware OpenSearch queries with jEAP."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9859,7 +10679,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-opensearch-index-writer-service",
+      "jeap-admin-ch-jeap-opensearch-index-type",
+      "jme-admin-ch-jme-index-type-registry",
+      "jeap-admin-ch-jeap-opensearch-client-starter"
+    ]
   },
   {
     "id": "jme-admin-ch-jme-process-context-example",
@@ -9917,8 +10743,9 @@
     "ai": {
       "summary": {
         "en": "Example project demonstrating how to use the jEAP Process Context Service.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı backend servisi / API. Example project demonstrating how to use the jEAP Process Context Service."
+        "tr": "Example project demonstrating how to use the jEAP Process Context Service."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -9938,7 +10765,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-process-context-service",
+      "jeap-admin-ch-jeap-process-archive-service",
+      "jeap-admin-ch-jeap-reaction-observer",
+      "jme-admin-ch-jme-server-sent-events-example"
+    ]
   },
   {
     "id": "jme-admin-ch-jme-server-sent-events-example",
@@ -9996,8 +10829,9 @@
     "ai": {
       "summary": {
         "en": "Example applications demonstrating anonymous and authenticated server-sent events with jEAP.",
-        "tr": "Federal Office of Information Technology, Systems and Telecommunication tarafından geliştirilen application development odaklı backend servisi / API. Example applications demonstrating anonymous and authenticated server-sent events with jEAP."
+        "tr": "Example applications demonstrating anonymous and authenticated server-sent events with jEAP."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "application-development",
         "java",
@@ -10017,7 +10851,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "jeap-admin-ch-jeap-server-sent-events",
+      "jeap-admin-ch-jeap-oauth-mock-server",
+      "jme-admin-ch-jme-process-context-example",
+      "jeap-admin-ch-jeap-messaging-outbox"
+    ]
   },
   {
     "id": "machinelearningzh-simply-simplify-language-api",
@@ -10081,8 +10921,9 @@
     "ai": {
       "summary": {
         "en": "Simply Simplify German Language -- API Version",
-        "tr": "Zurich tarafından geliştirilen office odaklı backend servisi / API. Simply Simplify German Language -- API Version"
+        "tr": "Simply Simplify German Language -- API Version"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "office",
         "python",
@@ -10101,7 +10942,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "machinelearningzh-simply-simplify-language",
+      "machinelearningzh-zix-understandability-index",
+      "machinelearningzh-ai-chat",
+      "dcc-bs-bs-translator-backend"
+    ]
   },
   {
     "id": "opendata-swiss-ckanext-switzerland-users",
@@ -10162,8 +11009,9 @@
     "ai": {
       "summary": {
         "en": "CKAN extension implementing a user search and can display users by organization and roles for opendata.swiss",
-        "tr": "opendata-swiss tarafından geliştirilen grant management odaklı eklenti. CKAN extension implementing a user search and can display users by organization and roles for opendata.swiss"
+        "tr": "CKAN extension implementing a user search and can display users by organization and roles for opendata.swiss"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "grant-management",
         "python",
@@ -10182,7 +11030,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "opendata-swiss-ckanext-switzerland-ng",
+      "opendatazurich-ckan-frontend",
+      "opendata-swiss-ckanext-dcatapchharvest",
+      "opendata-swiss-ckanext-geocat"
+    ]
   },
   {
     "id": "republique-et-canton-de-geneve-ge-televerse-back",
@@ -10242,8 +11096,9 @@
     "ai": {
       "summary": {
         "en": "Application mobile de téléversement de documents pour les formulaires en ligne de l'État de Genève (partie backend)",
-        "tr": "Genève tarafından geliştirilen belge ve PDF/OCR yönetimi odaklı backend servisi / API. Application mobile de téléversement de documents pour les formulaires en ligne de l'État de Genève (partie backend)"
+        "tr": "Application mobile de téléversement de documents pour les formulaires en ligne de l'État de Genève (partie backend)"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "document-management",
         "java",
@@ -10263,6 +11118,12 @@
     },
     "qualityIssues": [
       "missing-english-description"
+    ],
+    "similarIds": [
+      "jme-admin-ch-jme-process-context-example",
+      "jeap-admin-ch-jeap-doc-service",
+      "oblique-bit-oblique",
+      "jme-admin-ch-jme-monitor-example"
     ]
   },
   {
@@ -10323,8 +11184,9 @@
     "ai": {
       "summary": {
         "en": "Dotnet libraries for applications of the federal chancellery",
-        "tr": "Bundeskanzlei tarafından geliştirilen kamu yazılımı odaklı kütüphane / paket. Dotnet libraries for applications of the federal chancellery"
+        "tr": "Dotnet libraries for applications of the federal chancellery"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "library",
         "mit",
@@ -10343,7 +11205,13 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiss-fch-cube",
+      "swiss-oss-catalog",
+      "swiss-designsystem",
+      "metadata-swiss-i14y"
+    ]
   },
   {
     "id": "swisstopo-swissgeol-assets-dataextraction",
@@ -10405,8 +11273,9 @@
     "ai": {
       "summary": {
         "en": "Classification pipeline for categorising PDF pages from geological reports into document classes",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen CBS ve haritalama odaklı backend servisi / API. Classification pipeline for categorising PDF pages from geological reports into document classes"
+        "tr": "Classification pipeline for categorising PDF pages from geological reports into document classes"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "document-management",
@@ -10430,6 +11299,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "swisstopo-swissgeol-assets-suite",
+      "swisstopo-swissgeol-boreholes-dataextraction",
+      "swisstopo-swissgeol-ocr",
+      "swisstopo-swissgeol-boreholes-suite"
     ]
   },
   {
@@ -10497,8 +11372,9 @@
     "ai": {
       "summary": {
         "en": "lexic.swissgeol.ch is a semantic web based platform for controlled geological vocabularies and classifications.",
-        "tr": "Bundesamt für Landestopografie (swisstopo) tarafından geliştirilen CBS ve haritalama odaklı web uygulaması. lexic.swissgeol.ch is a semantic web based platform for controlled geological vocabularies and classifications."
+        "tr": "lexic.swissgeol.ch is a semantic web based platform for controlled geological vocabularies and classifications."
       },
+      "summaryFallbackTr": true,
       "tags": [
         "geographic-information-systems",
         "data-collection",
@@ -10522,6 +11398,12 @@
     },
     "qualityIssues": [
       "missing-categories"
+    ],
+    "similarIds": [
+      "swisstopo-swissgeol-assets-suite",
+      "swissgeo-web-portal",
+      "swisstopo-swissgeol-viewer-suite",
+      "swisstopo-swissgeol-boreholes-suite"
     ]
   },
   {
@@ -10590,8 +11472,9 @@
     "ai": {
       "summary": {
         "en": "Shared Kotlin Multiplatform libraries for the swiyu Trust Infrastructure",
-        "tr": "Bundesamt für Justiz tarafından geliştirilen digital citizenship odaklı kütüphane / paket. Shared Kotlin Multiplatform libraries for the swiyu Trust Infrastructure"
+        "tr": "Shared Kotlin Multiplatform libraries for the swiyu Trust Infrastructure"
       },
+      "summaryFallbackTr": true,
       "tags": [
         "digital-citizenship",
         "identity-management",
@@ -10612,6 +11495,12 @@
         ]
       }
     },
-    "qualityIssues": []
+    "qualityIssues": [],
+    "similarIds": [
+      "swiyu-admin-ch-eidch-android-wallet",
+      "swiyu-admin-ch-eidch-ios-wallet",
+      "swiyu-admin-ch-swiyu-verifier",
+      "swiyu-admin-ch-swiyu-issuer"
+    ]
   }
 ]

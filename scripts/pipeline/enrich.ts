@@ -29,15 +29,6 @@ const CATEGORY_TR_LABEL: Record<string, string> = {
   other: 'kamu yazılımı',
 };
 
-const SOFTWARE_TYPE_TR: Record<string, string> = {
-  'standalone/web': 'web uygulaması',
-  'standalone/backend': 'backend servisi / API',
-  'standalone/desktop': 'masaüstü uygulaması',
-  'standalone/mobile': 'mobil uygulama',
-  library: 'kütüphane / paket',
-  addon: 'eklenti',
-};
-
 const SOFTWARE_TYPE_EN: Record<string, string> = {
   'standalone/web': 'web application',
   'standalone/backend': 'backend service / API',
@@ -115,11 +106,11 @@ export function enrichToolLocal(tool: CatalogTool): CatalogTool {
     `${tool.name} is an open-source project maintained by ${tool.org.name}.`;
 
   const typeEn = (tool.softwareType && SOFTWARE_TYPE_EN[tool.softwareType]) || 'open-source tool';
-  const typeTr = (tool.softwareType && SOFTWARE_TYPE_TR[tool.softwareType]) || 'açık kaynak araç';
   const primaryCat = categories[0] ?? 'other';
   const catTr = CATEGORY_TR_LABEL[primaryCat] ?? primaryCat.replace(/-/g, ' ');
 
-  const summaryTr = `${tool.org.name} tarafından geliştirilen ${catTr} odaklı ${typeTr}. ${baseSummary}`;
+  // Keep summary clean and honest — never glue an English sentence onto a Turkish boilerplate prefix.
+  const summaryTr = baseSummary;
 
   const useCasesEn: string[] = [];
   const useCasesTr: string[] = [];
@@ -135,7 +126,7 @@ export function enrichToolLocal(tool: CatalogTool): CatalogTool {
   if (useCasesEn.length === 0) {
     useCasesEn.push(`Deploy or adapt this ${typeEn} under ${tool.license}`);
     useCasesEn.push(`Reference implementation from ${tool.org.name} (${tool.org.handle})`);
-    useCasesTr.push(`${tool.license} lisansı ile kuruma özel olarak kurup uyarlama`);
+    useCasesTr.push(`${tool.license} lisansı ile ${catTr} amaçlı kurulum ve uyarlama`);
     useCasesTr.push(`${tool.org.name} (${tool.org.handle}) için referans uygulama incelemesi`);
   }
 
@@ -149,6 +140,7 @@ export function enrichToolLocal(tool: CatalogTool): CatalogTool {
         en: baseSummary,
         tr: summaryTr,
       },
+      summaryFallbackTr: true,
       tags: buildTags(tool, categories),
       useCases: {
         en: useCasesEn.slice(0, 3),

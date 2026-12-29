@@ -5,6 +5,7 @@ import type { CatalogMeta, CatalogTool, OrgTier, RawSnapshot } from '../../src/l
 import { fetchSwissCatalogSnapshot } from './fetch';
 import { normalizeSnapshot } from './normalize';
 import { enrichTools } from './enrich';
+import { attachSimilarTools } from './embed';
 
 const RAW_PATH = path.resolve(process.cwd(), 'data/raw/snapshot.json');
 const REPORT_PATH = path.resolve(process.cwd(), 'data/reports/validation.json');
@@ -69,17 +70,18 @@ async function main() {
 
   const { tools: normalized, issues } = normalizeSnapshot(snapshot.items);
   const { tools: enriched, usedMode } = await enrichTools(normalized, enrichMode);
-  const meta = buildMeta(snapshot, enriched, usedMode);
+  const { tools: withEmbeddings, mode: embedMode } = await attachSimilarTools(enriched);
+  const meta = buildMeta(snapshot, withEmbeddings, usedMode);
 
   await mkdir(path.dirname(REPORT_PATH), { recursive: true });
   await mkdir(path.dirname(CATALOG_PATH), { recursive: true });
 
   await writeFile(REPORT_PATH, JSON.stringify({ generatedAt: meta.generatedAt, totalIssues: issues.length, issues }, null, 2), 'utf8');
-  await writeFile(CATALOG_PATH, JSON.stringify(enriched, null, 2), 'utf8');
+  await writeFile(CATALOG_PATH, JSON.stringify(withEmbeddings, null, 2), 'utf8');
   await writeFile(META_PATH, JSON.stringify(meta, null, 2), 'utf8');
 
   console.log(
-    `[pipeline] Done! ${meta.totalTools} tools from ${meta.totalOrgsWithPubliccode}/${meta.totalOrgsScanned} orgs (enrich=${usedMode}, validation issues=${issues.length}).`
+    `[pipeline] Done! ${meta.totalTools} tools from ${meta.totalOrgsWithPubliccode}/${meta.totalOrgsScanned} orgs (enrich=${usedMode}, embed=${embedMode}, validation issues=${issues.length}).`
   );
 }
 
