@@ -87,7 +87,7 @@ const metaRows = [
     <div class="mt-5 flex flex-wrap gap-1.5">
       {tool.categories.map((cat) => (
         <span class="font-mono-tech rounded-md bg-[var(--bg-subtle)] px-2.5 py-1 text-[11px] text-[var(--text-secondary)]">
-          {formatCategory(cat)}
+          {formatCategory(cat, locale)}
         </span>
       ))}
       {tool.ai.tags.map((tag) => (

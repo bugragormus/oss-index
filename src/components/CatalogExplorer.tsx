@@ -199,7 +199,7 @@ export default function CatalogExplorer({ tools, meta, locale }: Props) {
               <option value="all">{t.filters.all}</option>
               {topCategories.map((c) => (
                 <option key={c.value} value={c.value}>
-                  {formatCategory(c.value)} ({c.count})
+                  {formatCategory(c.value, locale)} ({c.count})
                 </option>
               ))}
             </select>
@@ -312,7 +312,7 @@ export default function CatalogExplorer({ tools, meta, locale }: Props) {
                         key={cat}
                         className="font-mono-tech rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 text-[10.5px] text-[var(--text-secondary)]"
                       >
-                        {formatCategory(cat)}
+                        {formatCategory(cat, locale)}
                       </span>
                     ))}
                     {tool.inferredCategories && (

@@ -41,19 +41,19 @@ export function createCatalogSearch(tools: CatalogTool[], locale: Locale) {
     storeFields: ['id'],
     searchOptions: {
       prefix: true,
-      fuzzy: 0.2,
+      fuzzy: 0.15,
       combineWith: 'OR',
       boost: {
-        name: 4.0,
-        originalName: 2.0,
-        tags: 3.0,
-        categories: 2.6,
-        shortDescription: 2.2,
+        name: 5.0,
+        originalName: 2.5,
+        tags: 3.5,
+        categories: 3.0,
+        shortDescription: 2.4,
         organisationName: 1.8,
         orgHandle: 1.6,
-        useCases: 1.5,
+        useCases: 1.6,
         summary: 1.4,
-        features: 1.2,
+        features: 1.3,
         repoLanguage: 1.2,
         license: 1.1,
         licenseFamily: 1.0,
@@ -90,9 +90,15 @@ export function createCatalogSearch(tools: CatalogTool[], locale: Locale) {
 
     const expanded = expandQueryTerms(trimmed);
     const results = ms.search(expanded || trimmed);
+    if (results.length === 0) return [];
+
+    // Filter out weak tail matches so searches feel crisp and relevant.
+    const topScore = results[0].score;
+    const minScore = Math.max(2.0, topScore * 0.22);
     const matched: CatalogTool[] = [];
 
     for (const r of results) {
+      if (r.score < minScore) break;
       const item = byId.get(r.id);
       if (item) matched.push(item);
     }
